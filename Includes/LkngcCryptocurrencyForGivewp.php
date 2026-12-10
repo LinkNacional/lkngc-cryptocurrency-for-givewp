@@ -131,6 +131,7 @@ final class LkngcCryptocurrencyForGivewp {
     private function define_admin_hooks(): void {
         $plugin_admin = new LkngcCryptocurrencyForGivewpAdmin($this->get_plugin_name(), $this->get_version());
         $this->loader->add_filter('plugin_action_links_' . LKNGC_GIVE_CRYPTOCURRENCY_FOR_GIVEWP_BASENAME, 'Lkngc\CryptocurrencyForGivewp\Includes\LkngcCryptocurrencyForGivewpHelper', 'plugin_row_meta', 10, 2);
+        $this->loader->add_action('admin_enqueue_scripts', $plugin_admin, 'enqueue_styles');
         $this->loader->add_action('admin_enqueue_scripts', $plugin_admin, 'enqueue_scripts');
         $this->loader->add_action('give_view_donation_details_billing_after', $plugin_admin, 'lkngc_cryptocurrency_for_givewp_donation_details');
         $this->loader->add_action('givewp_register_payment_gateway', $this, 'new_gateway_register');

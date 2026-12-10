@@ -51,6 +51,20 @@ final class LkngcCryptocurrencyForGivewpAdmin {
             case 'lkngc-cryptocurrency-for-givewp':
 
                 $settings[] = array(
+                    'type' => 'checkbox',
+                    'id' => 'lkngc-crypto-menu',
+                    'name' => '
+                    <div class="lkn-container-menu">
+                        <ul class="lkngc-crypto-menu" id="lkngc-crypto-menu">
+                            <li class="lkngc-crypto-menu-ativo" data-tab="geral">' . esc_html__('Geral', 'lkngc-cryptocurrency-for-givewp') . '</li>
+                            <li data-tab="debug">' . esc_html__('Depuração', 'lkngc-cryptocurrency-for-givewp') . '</li>
+                        </ul>
+                    </div>'
+                );
+
+                // Sem a chave 'title': o Give imprime um <div><h2>..</h2><hr></div>
+                // duplicado quando ela existe. O 'id' mantem o wrapper da tabela.
+                $settings[] = array(
                     'type' => 'title',
                     'id' => 'lkn_give_cryptocurrency',
                 );
@@ -205,6 +219,51 @@ final class LkngcCryptocurrencyForGivewpAdmin {
     }
 
     /**
+     * Verifica se a página atual é a seção de configuração do plugin.
+     *
+     * @return bool
+     */
+    private function is_plugin_settings_page(): bool {
+        // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- leitura read-only usada apenas para decidir enqueue de asset.
+        $page = isset($_GET['page']) ? sanitize_key(wp_unslash($_GET['page'])) : '';
+        // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- idem acima.
+        $section = isset($_GET['section']) ? sanitize_key(wp_unslash($_GET['section'])) : '';
+
+        return 'give-settings' === $page && 'lkngc-cryptocurrency-for-givewp' === $section;
+    }
+
+    /**
+     * Renderiza o card lateral da tela de configuração.
+     *
+     * @return string
+     */
+    private function render_admin_sidebar_card(): string {
+        ob_start();
+        include __DIR__ . '/templates/lkngc-admin-sidebar-card.php';
+
+        return (string) ob_get_clean();
+    }
+
+    /**
+     * Register the stylesheets for the admin area.
+     *
+     * @since    4.0.5
+     */
+    public function enqueue_styles(): void {
+        if (! $this->is_plugin_settings_page()) {
+            return;
+        }
+
+        wp_enqueue_style(
+            'lkngc-cryptocurrency-for-givewp-admin-settings',
+            plugin_dir_url(__FILE__) . 'css/lkngc-admin-settings.css',
+            array(),
+            $this->version,
+            'all'
+        );
+    }
+
+    /**
      * Register the JavaScript for the admin area.
      *
      * @since    1.0.0
@@ -229,5 +288,33 @@ final class LkngcCryptocurrencyForGivewpAdmin {
         );
 
         wp_localize_script($this->plugin_name, 'lknCryptoGlobal', $lknCryptoArray);
+
+        if (! $this->is_plugin_settings_page()) {
+            return;
+        }
+
+        wp_enqueue_script(
+            'lkngc-cryptocurrency-for-givewp-admin-settings-js',
+            plugin_dir_url(__FILE__) . 'js/lkngc-admin-settings.js',
+            array(),
+            $this->version,
+            true
+        );
+
+        wp_localize_script(
+            'lkngc-cryptocurrency-for-givewp-admin-settings-js',
+            'lkngcAdminTranslations',
+            array(
+                'sidebarCardHTML' => $this->render_admin_sidebar_card(),
+                'subtitles' => array(
+                    'lkn_give_cryptocurrency_bitcoin_wallet' => __('Enter the Bitcoin wallet that will receive the donations.', 'lkngc-cryptocurrency-for-givewp'),
+                    'lkn_give_cryptocurrency_ethereum_wallet' => __('Enter the Ethereum wallet that will receive the donations.', 'lkngc-cryptocurrency-for-givewp'),
+                    'lkn_give_cryptocurrency_enable_error_margin' => __('Tolerate small differences between the expected and the received amount.', 'lkngc-cryptocurrency-for-givewp'),
+                    'lkn_give_cryptocurrency_error_margin' => __('Percentage of tolerance applied when matching transactions.', 'lkngc-cryptocurrency-for-givewp'),
+                    'lkn_give_cryptocurrency_debug' => __('Saves the transaction history to the logs.', 'lkngc-cryptocurrency-for-givewp'),
+                    'lkn_give_cryptocurrency_debug_advanced' => __('Prints gateway details in the browser console.', 'lkngc-cryptocurrency-for-givewp'),
+                ),
+            )
+        );
     }
 }

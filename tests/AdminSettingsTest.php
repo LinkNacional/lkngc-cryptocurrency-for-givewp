@@ -53,6 +53,7 @@ final class AdminSettingsTest extends TestCase {
 
         $this->assertSame(
             array(
+                'lkngc-crypto-menu',
                 'lkn_give_cryptocurrency',
                 'lkn_give_cryptocurrency_bitcoin_wallet',
                 'lkn_give_cryptocurrency_ethereum_wallet',
@@ -65,7 +66,8 @@ final class AdminSettingsTest extends TestCase {
             $this->setting_ids( $settings )
         );
 
-        $this->assertSame( 'title', $settings[0]['type'] );
+        $this->assertSame( 'checkbox', $settings[0]['type'] );
+        $this->assertSame( 'title', $settings[1]['type'] );
         $this->assertSame( 'sectionend', $settings[ count( $settings ) - 1 ]['type'] );
     }
 
