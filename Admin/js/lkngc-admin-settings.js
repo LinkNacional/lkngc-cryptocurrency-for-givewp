@@ -30,8 +30,15 @@
   function fieldIdFrom (row) {
     var input = row.querySelector('td input, td select, td textarea, td fieldset')
 
+    /*
+     * Sem input (o botao do PRO troca o <input> por um <button>), o th ainda
+     * tem o label[for] apontando para o id do campo. Sem esse fallback a linha
+     * fica sem aba e vaza para todas as abas.
+     */
     if (!input) {
-      return null
+      var thLabel = row.querySelector('th label[for]')
+
+      return thLabel ? thLabel.getAttribute('for') : null
     }
 
     if (input.tagName.toLowerCase() === 'fieldset') {
@@ -113,36 +120,44 @@
     header.appendChild(divider)
 
     cell.insertBefore(header, cell.firstChild)
+
+    /*
+     * Terceira camada de texto, como o block_description do Pix: a descricao
+     * fica ABAIXO do input, dentro do card, para qualquer tipo de campo
+     * (text, number, radio). Vai no fim do <td> para nao competir com o input.
+     */
+    var description2 = fieldId ? (translations.descriptions || {})[fieldId] : null
+
+    if (description2) {
+      var cardDescription = document.createElement('p')
+      cardDescription.className = 'lkngc-card-description'
+      cardDescription.textContent = description2
+      cell.appendChild(cardDescription)
+    }
   }
 
   /*
-   * Campos por aba. Cada linha do form pertence a exatamente uma aba; a aba
-   * Geral fica com o que nao e depuracao, e a Depuracao com os campos debug.
+   * Abas vindas do PHP (lkngc_cryptocurrency_tab_fields). O JS nao mantem
+   * lista paralela: se o PRO registra a aba dele por filtro, ela aparece aqui
+   * sem alteracao neste arquivo. Formato: { slug: { label, fields: [] } }.
    */
-  var TAB_FIELDS = {
-    geral: [
-      'lkn_give_cryptocurrency_bitcoin_wallet',
-      'lkn_give_cryptocurrency_ethereum_wallet',
-      'lkn_give_cryptocurrency_enable_error_margin',
-      'lkn_give_cryptocurrency_error_margin'
-    ],
-    debug: [
-      'lkn_give_cryptocurrency_debug',
-      'lkn_give_cryptocurrency_debug_advanced'
-    ]
-  }
+  var TABS = translations.tabs || {}
 
-  var DEFAULT_TAB = 'geral'
+  var TAB_KEYS = Object.keys(TABS)
+
+  var DEFAULT_TAB = TAB_KEYS.length ? TAB_KEYS[0] : 'geral'
 
   function tabOfField (fieldId) {
-    var keys = Object.keys(TAB_FIELDS)
     var i
     var j
+    var fields
 
-    for (i = 0; i < keys.length; i += 1) {
-      for (j = 0; j < TAB_FIELDS[keys[i]].length; j += 1) {
-        if (TAB_FIELDS[keys[i]][j] === fieldId) {
-          return keys[i]
+    for (i = 0; i < TAB_KEYS.length; i += 1) {
+      fields = (TABS[TAB_KEYS[i]] && TABS[TAB_KEYS[i]].fields) || []
+
+      for (j = 0; j < fields.length; j += 1) {
+        if (fields[j] === fieldId) {
+          return TAB_KEYS[i]
         }
       }
     }

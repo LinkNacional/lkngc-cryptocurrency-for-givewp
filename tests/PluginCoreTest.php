@@ -23,7 +23,7 @@ use Lkngc\CryptocurrencyForGivewp\Includes\LkngcCryptocurrencyForGivewpi18n;
  */
 final class PluginCoreTest extends TestCase {
     public function test_constantes_do_plugin(): void {
-        $this->assertSame( '4.0.4', LKNGC_GIVE_CRYPTOCURRENCY_FOR_GIVEWP_VERSION );
+        $this->assertSame( '4.1.0', LKNGC_GIVE_CRYPTOCURRENCY_FOR_GIVEWP_VERSION );
         $this->assertSame( '2.3.0', LKNGC_GIVE_CRYPTOCURRENCY_FOR_GIVEWP_MIN_GIVE_VERSION );
         $this->assertSame( 'lkngc-cryptocurrency-for-givewp', LKNGC_GIVE_CRYPTOCURRENCY_FOR_GIVEWP_TEXT_DOMAIN );
         $this->assertSame(

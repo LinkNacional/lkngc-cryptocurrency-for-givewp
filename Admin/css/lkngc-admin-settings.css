@@ -108,6 +108,18 @@
     margin: 0 0 6px;
 }
 
+/*
+ * Descricao abaixo do input, dentro do card (equivalente ao block_description
+ * do Pix). Vale para text, number e radio, porque e aplicada no fim do <td>.
+ */
+.lkngc-settings-block .lkngc-card-description {
+    color: rgb(100, 105, 112);
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.45;
+    margin: 8px 0 0;
+}
+
 
 .lkngc-settings-block .give-input-field,
 .lkngc-settings-block select {

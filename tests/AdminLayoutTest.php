@@ -148,8 +148,9 @@ final class AdminLayoutTest extends TestCase {
     {
         $php = (string) file_get_contents( $this->plugin_file( 'Admin/LkngcCryptocurrencyForGivewpAdmin.php' ) );
 
-        $this->assertStringContainsString( 'data-tab="geral"', $php, 'Aba Geral ausente.' );
-        $this->assertStringContainsString( 'data-tab="debug"', $php, 'Aba Depuracao ausente.' );
+        $this->assertMatchesRegularExpression( "/'geral'\s*=>/", $php, 'Aba Geral ausente no mapa.' );
+        $this->assertMatchesRegularExpression( "/'debug'\s*=>/", $php, 'Aba Depuracao ausente no mapa.' );
+        $this->assertStringContainsString( 'data-tab="', $php, 'O menu precisa renderizar o data-tab.' );
         $this->assertStringNotContainsString( 'data-target=', $php, 'O menu antigo (scroll por campo) precisa sair.' );
     }
 
@@ -158,7 +159,8 @@ final class AdminLayoutTest extends TestCase {
      */
     public function test_cada_campo_esta_na_aba_correta(): void
     {
-        $js = (string) file_get_contents( $this->plugin_file( 'Admin/js/lkngc-admin-settings.js' ) );
+        /* O mapa mora no PHP; o JS so consome. */
+        $js = (string) file_get_contents( $this->plugin_file( 'Admin/LkngcCryptocurrencyForGivewpAdmin.php' ) );
 
         foreach ( array(
             'lkn_give_cryptocurrency_bitcoin_wallet',
@@ -167,7 +169,7 @@ final class AdminLayoutTest extends TestCase {
             'lkn_give_cryptocurrency_error_margin',
         ) as $field ) {
             $this->assertMatchesRegularExpression(
-                '/geral\s*:\s*\[[^\]]*' . preg_quote( $field, '/' ) . '/s',
+                "/'geral'\s*=>\s*array\(.*?'" . preg_quote( $field, '/' ) . "'/s",
                 $js,
                 "Campo {$field} deveria estar na aba Geral."
             );
@@ -178,7 +180,7 @@ final class AdminLayoutTest extends TestCase {
             'lkn_give_cryptocurrency_debug_advanced',
         ) as $field ) {
             $this->assertMatchesRegularExpression(
-                '/debug\s*:\s*\[[^\]]*' . preg_quote( $field, '/' ) . '/s',
+                "/'debug'\s*=>\s*array\(.*?'" . preg_quote( $field, '/' ) . "'/s",
                 $js,
                 "Campo {$field} deveria estar na aba Depuracao."
             );
@@ -197,6 +199,128 @@ final class AdminLayoutTest extends TestCase {
         $this->assertStringContainsString( 'lkngc-tab-hidden', $css, 'CSS da linha escondida ausente.' );
         $this->assertStringContainsString( 'lkngc-tab-hidden', $js, 'JS precisa aplicar a classe de linha escondida.' );
         $this->assertStringContainsString( 'applyTab', $js, 'JS precisa de uma funcao que aplica a aba ativa.' );
+    }
+
+    /**
+     * As abas nascem de um mapa filtavel: o PRO injeta a aba dele sem que o
+     * FREE precise conhecer os campos do PRO.
+     */
+    public function test_as_abas_vem_de_um_mapa_filtravel(): void
+    {
+        $php = (string) file_get_contents( $this->plugin_file( 'Admin/LkngcCryptocurrencyForGivewpAdmin.php' ) );
+
+        $this->assertStringContainsString( 'lkngc_cryptocurrency_tab_fields', $php, 'Filtro das abas ausente.' );
+        $this->assertMatchesRegularExpression( "/'geral'\s*=>\s*array\(/", $php, 'Aba Geral ausente no mapa.' );
+        $this->assertMatchesRegularExpression( "/'debug'\s*=>\s*array\(/", $php, 'Aba Depuracao ausente no mapa.' );
+        $this->assertStringContainsString( 'data-tab="', $php, 'O menu precisa renderizar o data-tab.' );
+    }
+
+    /**
+     * O PRO anexa os campos dele ANTES do sectionend; depois dele a tabela do
+     * Give ja fechou e os campos apareceriam fora do card.
+     */
+    public function test_campos_do_pro_entram_antes_do_sectionend(): void
+    {
+        $php = (string) file_get_contents( $this->plugin_file( 'Admin/LkngcCryptocurrencyForGivewpAdmin.php' ) );
+
+        $this->assertStringContainsString( 'lkngc_cryptocurrency_settings_fields', $php, 'Filtro de campos do PRO ausente.' );
+
+        $filter_at = strpos( $php, 'lkngc_cryptocurrency_settings_fields' );
+        $sectionend_at = strpos( $php, "'type' => 'sectionend'" );
+
+        $this->assertNotFalse( $filter_at );
+        $this->assertNotFalse( $sectionend_at );
+        $this->assertLessThan( $sectionend_at, $filter_at, 'O filtro precisa rodar antes do sectionend.' );
+    }
+
+    /**
+     * O JS nao mantem lista paralela de campos: consome o mapa que o PHP
+     * mandou, senao a aba PRO nunca existiria para ele.
+     */
+    public function test_o_js_consome_o_mapa_de_abas_do_php(): void
+    {
+        $js = (string) file_get_contents( $this->plugin_file( 'Admin/js/lkngc-admin-settings.js' ) );
+
+        $this->assertStringContainsString( 'translations.tabs', $js, 'JS precisa ler as abas localizadas.' );
+        $this->assertMatchesRegularExpression(
+            '/Object\.keys\(\s*TABS\s*\)/',
+            $js,
+            'JS precisa percorrer as abas dinamicamente.'
+        );
+        $this->assertStringNotContainsString(
+            "'lkn_give_cryptocurrency_debug'",
+            $js,
+            'O JS nao pode manter lista paralela de campos.'
+        );
+    }
+
+    /**
+     * O botao do PRO substitui o <input> do campo por um <button>. Sem o
+     * input, o JS nao consegue descobrir o id e a linha vaza para TODAS as
+     * abas. O <label for> do th continua apontando para o id: e o fallback.
+     */
+    public function test_a_linha_sem_input_ainda_descobre_o_id_pelo_label(): void
+    {
+        $js = (string) file_get_contents( $this->plugin_file( 'Admin/js/lkngc-admin-settings.js' ) );
+
+        $this->assertMatchesRegularExpression(
+            '/th\s+label\[for\]/',
+            $js,
+            'Sem input, o JS precisa cair no label[for] do th.'
+        );
+        $this->assertMatchesRegularExpression(
+            "/getAttribute\\(\\s*['\"]for['\"]\\s*\\)/",
+            $js,
+            'O fallback precisa ler o atributo for do label.'
+        );
+    }
+
+    /**
+     * O subtitulo do card e o texto da coluna lateral tambem precisam ser
+     * filtravels: os campos que o PRO injeta (licenca, botao) nao existem
+     * aqui, e sem o filtro eles aparecem sem descricao nenhuma.
+     */
+    public function test_os_subtitulos_dos_cards_sao_filtraveis(): void
+    {
+        $php = (string) file_get_contents( $this->plugin_file( 'Admin/LkngcCryptocurrencyForGivewpAdmin.php' ) );
+
+        $this->assertStringContainsString(
+            'lkngc_cryptocurrency_field_subtitles',
+            $php,
+            'Falta o filtro dos subtitulos: campos do PRO ficam sem descricao no card.'
+        );
+        $this->assertMatchesRegularExpression(
+            "/'subtitles'\s*=>\s*apply_filters\(/",
+            $php,
+            'O mapa de subtitulos precisa passar pelo filtro.'
+        );
+    }
+
+    /**
+     * Terceira camada de texto, como o block_description do Pix: uma
+     * descricao ABAIXO do input, dentro do card, para todo tipo de campo
+     * (text, number, radio). Nao e o subtitulo nem a coluna lateral.
+     */
+    public function test_existe_descricao_abaixo_do_input_em_todos_os_tipos(): void
+    {
+        $php = (string) file_get_contents( $this->plugin_file( 'Admin/LkngcCryptocurrencyForGivewpAdmin.php' ) );
+        $js  = (string) file_get_contents( $this->plugin_file( 'Admin/js/lkngc-admin-settings.js' ) );
+        $css = (string) file_get_contents( $this->plugin_file( 'Admin/css/lkngc-admin-settings.css' ) );
+
+        $this->assertStringContainsString(
+            'lkngc_cryptocurrency_field_descriptions',
+            $php,
+            'Falta o filtro das descricoes de input.'
+        );
+        $this->assertMatchesRegularExpression(
+            "/'descriptions'\\s*=>\\s*apply_filters\\(/",
+            $php,
+            'O mapa de descricoes precisa passar pelo filtro.'
+        );
+        $this->assertStringContainsString( 'translations.descriptions', $js, 'JS precisa ler as descricoes.' );
+        $this->assertStringContainsString( 'lkngc-card-description', $js, 'JS precisa criar o elemento da descricao.' );
+        $this->assertStringContainsString( 'cell.appendChild(cardDescription)', $js, 'A descricao vai ao fim do card (abaixo do input).' );
+        $this->assertStringContainsString( '.lkngc-card-description', $css, 'CSS da descricao abaixo do input ausente.' );
     }
 
     public function test_usa_logo_e_icones_reais(): void
@@ -382,12 +506,19 @@ final class AdminLayoutTest extends TestCase {
      * Nada de duplicar: a descricao sai do card em todos os tipos (o card ja
      * mostra o subtitulo do campo). O radio tambem precisa do seu subtitulo.
      */
-    public function test_a_descricao_nao_e_duplicada_no_card(): void
+    /**
+     * A descricao NATIVA do Give nao pode ser duplicada: ela vai para a coluna
+     * lateral e sai do card. A classe lkngc-card-description e outra coisa (a
+     * descricao de apoio abaixo do input, vinda de translations.descriptions),
+     * entao a assercao olha o elemento nativo, nao o nome da classe.
+     */
+    public function test_a_descricao_nativa_nao_e_duplicada_no_card(): void
     {
         $js = (string) file_get_contents( $this->plugin_file( 'Admin/js/lkngc-admin-settings.js' ) );
 
-        $this->assertStringNotContainsString( 'lkngc-card-description', $js, 'A descricao nao pode ser duplicada dentro do card.' );
-        $this->assertStringContainsString( 'description.parentNode.removeChild(description)', $js, 'A descricao deve sair do card.' );
+        $this->assertStringContainsString( 'description.parentNode.removeChild(description)', $js, 'A descricao nativa deve sair do card.' );
+        $this->assertStringNotContainsString( 'description.cloneNode', $js, 'A descricao nativa nao deve ser clonada para o card.' );
+        $this->assertStringContainsString( 'translations.descriptions', $js, 'A descricao do card vem de translations, nao do elemento nativo.' );
     }
 
     /**

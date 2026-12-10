@@ -50,16 +50,30 @@ final class LkngcCryptocurrencyForGivewpAdmin {
         switch (give_get_current_setting_section()) {
             case 'lkngc-cryptocurrency-for-givewp':
 
+                /*
+                 * O menu e as abas vem do mapa filtravel `get_tab_map()`: o PRO
+                 * anexa a aba dele por filtro e o FREE nao precisa conhecer os
+                 * campos do PRO. Cada <li> carrega o slug da aba em data-tab.
+                 */
+                $lkngc_menu = '<div class="lkn-container-menu"><ul class="lkngc-crypto-menu" id="lkngc-crypto-menu">';
+                $lkngc_first = true;
+
+                foreach ($this->get_tab_map() as $lkngc_tab_slug => $lkngc_tab) {
+                    $lkngc_menu .= sprintf(
+                        '<li class="%1$s" data-tab="%2$s">%3$s</li>',
+                        $lkngc_first ? 'lkngc-crypto-menu-ativo' : '',
+                        esc_attr($lkngc_tab_slug),
+                        esc_html($lkngc_tab['label'])
+                    );
+                    $lkngc_first = false;
+                }
+
+                $lkngc_menu .= '</ul></div>';
+
                 $settings[] = array(
                     'type' => 'checkbox',
                     'id' => 'lkngc-crypto-menu',
-                    'name' => '
-                    <div class="lkn-container-menu">
-                        <ul class="lkngc-crypto-menu" id="lkngc-crypto-menu">
-                            <li class="lkngc-crypto-menu-ativo" data-tab="geral">' . esc_html__('Geral', 'lkngc-cryptocurrency-for-givewp') . '</li>
-                            <li data-tab="debug">' . esc_html__('Depuração', 'lkngc-cryptocurrency-for-givewp') . '</li>
-                        </ul>
-                    </div>'
+                    'name' => $lkngc_menu,
                 );
 
                 // Sem a chave 'title': o Give imprime um <div><h2>..</h2><hr></div>
@@ -125,6 +139,15 @@ final class LkngcCryptocurrencyForGivewpAdmin {
                         'disabled' => __('Disable', 'lkngc-cryptocurrency-for-givewp'),
                     ),
                 );
+
+                /*
+                 * O PRO injeta os campos dele por aqui (aba PRO: licenca e
+                 * botao validar). Tem que ser ANTES do sectionend: depois dele
+                 * o Give ja fechou a <table> e os campos cairiam fora do card.
+                 */
+                foreach (apply_filters('lkngc_cryptocurrency_settings_fields', array()) as $lkngc_extra_field) {
+                    $settings[] = $lkngc_extra_field;
+                }
 
                 $settings[] = array(
                     'id' => 'lkn_give_cryptocurrency',
@@ -233,6 +256,43 @@ final class LkngcCryptocurrencyForGivewpAdmin {
     }
 
     /**
+     * Mapa das abas do painel: slug => label + campos.
+     *
+     * Fica em um filtro para o PRO anexar a aba dele sem que o FREE precise
+     * conhecer os campos do PRO. O JS consome este mesmo mapa, entao nao ha
+     * lista paralela de campos para dessincronizar.
+     *
+     * @return array<string, array{label: string, fields: string[]}>
+     */
+    public function get_tab_map(): array {
+        $tabs = array(
+            'geral' => array(
+                'label' => __('Geral', 'lkngc-cryptocurrency-for-givewp'),
+                'fields' => array(
+                    'lkn_give_cryptocurrency_bitcoin_wallet',
+                    'lkn_give_cryptocurrency_ethereum_wallet',
+                    'lkn_give_cryptocurrency_enable_error_margin',
+                    'lkn_give_cryptocurrency_error_margin',
+                ),
+            ),
+            'debug' => array(
+                'label' => __('Depuração', 'lkngc-cryptocurrency-for-givewp'),
+                'fields' => array(
+                    'lkn_give_cryptocurrency_debug',
+                    'lkn_give_cryptocurrency_debug_advanced',
+                ),
+            ),
+        );
+
+        /**
+         * Permite que o PRO registre a aba dele (licenca + botao validar).
+         *
+         * @param array $tabs Mapa slug => label + fields.
+         */
+        return apply_filters('lkngc_cryptocurrency_tab_fields', $tabs);
+    }
+
+    /**
      * Renderiza o card lateral da tela de configuração.
      *
      * @return string
@@ -306,14 +366,32 @@ final class LkngcCryptocurrencyForGivewpAdmin {
             'lkngcAdminTranslations',
             array(
                 'sidebarCardHTML' => $this->render_admin_sidebar_card(),
-                'subtitles' => array(
+                'tabs' => $this->get_tab_map(),
+                /*
+                 * Filtravel: o PRO injeta campos que o FREE nao conhece e
+                 * tambem precisa dar subtitulo a eles.
+                 */
+                /*
+                 * Descricao que aparece ABAIXO do input, dentro do card, para
+                 * todo tipo de campo (text, number, radio). No Pix e o
+                 * `block_description`; aqui vem de um mapa filtravel.
+                 */
+                'descriptions' => apply_filters('lkngc_cryptocurrency_field_descriptions', array(
+                    'lkn_give_cryptocurrency_bitcoin_wallet' => __('Paste the full Bitcoin address that will receive the donations.', 'lkngc-cryptocurrency-for-givewp'),
+                    'lkn_give_cryptocurrency_ethereum_wallet' => __('Paste the full Ethereum address that will receive the donations.', 'lkngc-cryptocurrency-for-givewp'),
+                    'lkn_give_cryptocurrency_enable_error_margin' => __('When enabled, small differences between the expected and the received amount are accepted.', 'lkngc-cryptocurrency-for-givewp'),
+                    'lkn_give_cryptocurrency_error_margin' => __('Type a percentage between 1 and 100. Example: 2 means a 2% tolerance.', 'lkngc-cryptocurrency-for-givewp'),
+                    'lkn_give_cryptocurrency_debug' => __('Writes the gateway steps to the Give logs. Keep it disabled on production.', 'lkngc-cryptocurrency-for-givewp'),
+                    'lkn_give_cryptocurrency_debug_advanced' => __('Also prints the gateway details to the browser console.', 'lkngc-cryptocurrency-for-givewp'),
+                )),
+                'subtitles' => apply_filters('lkngc_cryptocurrency_field_subtitles', array(
                     'lkn_give_cryptocurrency_bitcoin_wallet' => __('Enter the Bitcoin wallet that will receive the donations.', 'lkngc-cryptocurrency-for-givewp'),
                     'lkn_give_cryptocurrency_ethereum_wallet' => __('Enter the Ethereum wallet that will receive the donations.', 'lkngc-cryptocurrency-for-givewp'),
                     'lkn_give_cryptocurrency_enable_error_margin' => __('Tolerate small differences between the expected and the received amount.', 'lkngc-cryptocurrency-for-givewp'),
                     'lkn_give_cryptocurrency_error_margin' => __('Percentage of tolerance applied when matching transactions.', 'lkngc-cryptocurrency-for-givewp'),
                     'lkn_give_cryptocurrency_debug' => __('Saves the transaction history to the logs.', 'lkngc-cryptocurrency-for-givewp'),
                     'lkn_give_cryptocurrency_debug_advanced' => __('Prints gateway details in the browser console.', 'lkngc-cryptocurrency-for-givewp'),
-                ),
+                )),
             )
         );
     }

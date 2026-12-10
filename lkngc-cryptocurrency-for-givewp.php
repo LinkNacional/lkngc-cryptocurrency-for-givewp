@@ -16,7 +16,7 @@
  * Plugin Name:       Cryptocurrency Payment for GiveWP
  * Plugin URI:        https://www.linknacional.com.br/wordpress/givewp/criptomoedas/
  * Description:       Payment via Cryptocurrencies.
- * Version:           4.0.4
+ * Version:           4.1.0
  * Author:            Link Nacional
  * Author URI:        https://www.linknacional.com.br/
  * Requires PHP:      8.1
@@ -44,7 +44,7 @@ use Lkngc\CryptocurrencyForGivewp\Includes\LkngcCryptocurrencyForGivewpDeactivat
  * Start at version 1.0.0 and use SemVer - https://semver.org
  * Rename this for your plugin and update it as you release new versions.
  */
-define('LKNGC_GIVE_CRYPTOCURRENCY_FOR_GIVEWP_VERSION', '4.0.4');
+define('LKNGC_GIVE_CRYPTOCURRENCY_FOR_GIVEWP_VERSION', '4.1.0');
 
 define('LKNGC_GIVE_CRYPTOCURRENCY_FOR_GIVEWP_MIN_GIVE_VERSION', '2.3.0');
 
