@@ -1,269 +1,319 @@
-# Copyright (C) 2023 Link Nacional
-# This file is distributed under the GNU General Public License v2 or later.
+# Copyright (C) 2026 Link Nacional
+# This file is distributed under the GPL-3.0+.
 msgid ""
 msgstr ""
-"Project-Id-Version: Cryptocurrency Payment for GiveWP 3.0.0\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/give-cryptocurrency\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2023-03-13T11:44:59-03:00\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.7.1\n"
+"POT-Creation-Date: 2026-12-11T20:01:38+00:00\n"
+"Project-Id-Version: Cryptocurrency Payment for GiveWP 4.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/lkngc-cryptocurrency-for-givewp\n"
 "X-Domain: lkngc-cryptocurrency-for-givewp\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #. Plugin Name of the plugin
+#: lkngc-cryptocurrency-for-givewp.php:16
 msgid "Cryptocurrency Payment for GiveWP"
 msgstr ""
 
 #. Plugin URI of the plugin
-msgid "https://www.linknacional.com.br/wordpress/givewp/"
+#: lkngc-cryptocurrency-for-givewp.php:17
+msgid "https://www.linknacional.com.br/wordpress/givewp/criptomoedas/"
 msgstr ""
 
 #. Description of the plugin
+#: lkngc-cryptocurrency-for-givewp.php:18
 msgid "Payment via Cryptocurrencies."
 msgstr ""
 
 #. Author of the plugin
+#: lkngc-cryptocurrency-for-givewp.php:20
 msgid "Link Nacional"
 msgstr ""
 
 #. Author URI of the plugin
-msgid "https://www.linknacional.com.br"
+#: lkngc-cryptocurrency-for-givewp.php:21
+msgid "https://www.linknacional.com.br/"
 msgstr ""
 
-#: includes/admin/setting-admin.php:32
+#: Admin/LkngcCryptocurrencyForGivewpAdmin.php:87
 msgid "Bitcoin Wallet"
 msgstr ""
 
-#: includes/admin/setting-admin.php:34
+#: Admin/LkngcCryptocurrencyForGivewpAdmin.php:89
 msgid "The wallet where the Bitcoins received from the form will be stored"
 msgstr ""
 
-#: includes/admin/setting-admin.php:39
+#: Admin/LkngcCryptocurrencyForGivewpAdmin.php:94
 msgid "Ethereum Wallet"
 msgstr ""
 
-#: includes/admin/setting-admin.php:41
+#: Admin/LkngcCryptocurrencyForGivewpAdmin.php:96
 msgid "The wallet where the Ether received from the form will be stored"
 msgstr ""
 
-#: includes/admin/setting-admin.php:46
-msgid "Waves Wallet"
-msgstr ""
-
-#: includes/admin/setting-admin.php:48
-msgid "The wallet where Waves received from the form will be stored"
-msgstr ""
-
-#: includes/admin/setting-admin.php:53
-msgid "Debug Mode"
-msgstr ""
-
-#: includes/admin/setting-admin.php:55
-msgid "Enable environment for Debug."
-msgstr ""
-
-#: includes/admin/setting-admin.php:59
-msgid "Enable"
-msgstr ""
-
-#: includes/admin/setting-admin.php:60
-msgid "Disable"
-msgstr ""
-
-#: includes/admin/setting-admin.php:85
-msgid "Cryptocurrencies"
-msgstr ""
-
-#: includes/bitcoin.php:30
-#: includes/bitcoin.php:38
-#: includes/bitcoin.php:46
-#: includes/ethereum.php:30
-#: includes/ethereum.php:38
-#: includes/ethereum.php:46
-#: includes/waves.php:33
-#: includes/waves.php:41
-#: includes/waves.php:49
-msgid "Error:"
-msgstr ""
-
-#: includes/bitcoin.php:31
-msgid "Bitcoin wallet not reported or invalid."
-msgstr ""
-
-#: includes/bitcoin.php:39
-#: includes/ethereum.php:39
-#: includes/waves.php:42
-msgid "Donation disabled due to lack of SSL (HTTPS)."
-msgstr ""
-
-#: includes/bitcoin.php:47
-#: includes/ethereum.php:47
-#: includes/waves.php:50
-msgid "Missing or invalid module key."
-msgstr ""
-
-#: includes/bitcoin.php:799
-#: includes/bitcoin.php:853
-#: includes/bitcoin.php:904
-#: includes/ethereum.php:789
-#: includes/ethereum.php:844
-#: includes/ethereum.php:897
-#: includes/waves.php:692
-msgid "Pending payment"
-msgstr ""
-
-#: includes/bitcoin.php:834
-#: includes/bitcoin.php:885
-#: includes/ethereum.php:825
-#: includes/ethereum.php:878
-msgid "Completed"
-msgstr ""
-
-#: includes/ethereum.php:31
-msgid "Ethereum wallet not reported or invalid."
-msgstr ""
-
-#: includes/misc-functions.php:67
-msgid "Settings"
-msgstr ""
-
-#: includes/misc-functions.php:84
-msgid "Give Cryptocurrency Payment"
-msgstr ""
-
-#: includes/waves.php:34
-msgid "Waves wallet not reported or invalid."
-msgstr ""
-
-msgid "Payment Information"
-msgstr ""
-
-msgid "Secure Donation via SSL Encryption."
-msgstr ""
-
-msgid "Donation amount"
-msgstr ""
-
-msgid "Click here to copy"
-msgstr ""
-
-msgid "Remaining time to make the payment"
-msgstr ""
-
-msgid "Generate QR Code"
-msgstr ""
-
-msgid "Confirm payment"
-msgstr ""
-
-msgid "Copy to clipboard: Ctrl+C and hit Enter"
-msgstr ""
-
-msgid "Pay Waves"
-msgstr ""
-
-msgid "Successfully recognized transaction"
-msgstr ""
-
-msgid "Transaction not recognized, please try again later."
-msgstr ""
-
-msgid "There are no transactions in the registered wallet."
-msgstr ""
-
-msgid "Return message"
-msgstr ""
-
-msgid "Return identifider"
-msgstr ""
-
-msgid "Cryptocurrency value"
-msgstr ""
-
-msgid "Consult Transaction"
-msgstr ""
-
-msgid "Bitcoin Cryptocurrency"
-msgstr ""
-
-msgid "Ethereum Cryptocurrency"
-msgstr ""
-
-msgid "Waves Cryptocurrency"
-msgstr ""
-
-msgid "Activation Error:"
-msgstr ""
-
-msgid "You must have"
-msgstr ""
-
-msgid "version"
-msgstr ""
-
-msgid "for the Give Cryptocurrency add-on to activate"
-msgstr ""
-
-msgid "plugin installed and activated for the Give Cryptocurrency add-on to activate"
-msgstr ""
-
-msgid "To complete the payment, log in to the official Waves platform"
-msgstr ""
-
-msgid "Send"
-msgstr ""
-
-msgid "To"
-msgstr ""
-
-msgid "We were unable to confirm the payment."
-msgstr ""
-
-msgid "Click to copy the crypto amount."
-msgstr ""
-
-msgid "Click to copy the wallet."
-msgstr ""
-
-msgid "Donation Details"
-msgstr ""
-
-msgid "Return Message:"
-msgstr ""
-
-msgid "Return identifier:"
-msgstr ""
-
-msgid "Criptocurrency value:"
-msgstr ""
-
-msgid "Wallet:"
-msgstr ""
-
+#: Admin/LkngcCryptocurrencyForGivewpAdmin.php:101
 msgid "Enable error margin"
 msgstr ""
 
+#: Admin/LkngcCryptocurrencyForGivewpAdmin.php:103
 msgid "Enable error margin for transaction verification."
 msgstr ""
 
+#: Admin/LkngcCryptocurrencyForGivewpAdmin.php:107
+#: Admin/LkngcCryptocurrencyForGivewpAdmin.php:126
+#: Admin/LkngcCryptocurrencyForGivewpAdmin.php:138
+msgid "Enable"
+msgstr ""
+
+#: Admin/LkngcCryptocurrencyForGivewpAdmin.php:108
+#: Admin/LkngcCryptocurrencyForGivewpAdmin.php:127
+#: Admin/LkngcCryptocurrencyForGivewpAdmin.php:139
+msgid "Disable"
+msgstr ""
+
+#: Admin/LkngcCryptocurrencyForGivewpAdmin.php:113
 msgid "Error margin"
 msgstr ""
 
+#: Admin/LkngcCryptocurrencyForGivewpAdmin.php:115
 msgid "Define the error margin for transaction verification (ex: 2, for 2%)."
 msgstr ""
 
-msgid "[Query result]: Unrecognized transaction on blockchain"
+#: Admin/LkngcCryptocurrencyForGivewpAdmin.php:120
+msgid "Debug Mode"
 msgstr ""
 
-msgid "[Query result]: Payment confirmed"
+#: Admin/LkngcCryptocurrencyForGivewpAdmin.php:122
+msgid "Enable environment for Debug."
 msgstr ""
 
+#: Admin/LkngcCryptocurrencyForGivewpAdmin.php:132
+msgid "Advanced Debug Mode"
+msgstr ""
+
+#: Admin/LkngcCryptocurrencyForGivewpAdmin.php:134
+msgid "Enable environment for Debug in console JS"
+msgstr ""
+
+#: Admin/LkngcCryptocurrencyForGivewpAdmin.php:206
+msgid "Donation Details"
+msgstr ""
+
+#: Admin/LkngcCryptocurrencyForGivewpAdmin.php:207
+msgid "Return Message:"
+msgstr ""
+
+#: Admin/LkngcCryptocurrencyForGivewpAdmin.php:209
+msgid "Return identifier:"
+msgstr ""
+
+#: Admin/LkngcCryptocurrencyForGivewpAdmin.php:211
+msgid "Criptocurrency value:"
+msgstr ""
+
+#: Admin/LkngcCryptocurrencyForGivewpAdmin.php:213
+msgid "Wallet:"
+msgstr ""
+
+#: Admin/LkngcCryptocurrencyForGivewpAdmin.php:215
+msgid "Consult Transaction"
+msgstr ""
+
+#: Admin/LkngcCryptocurrencyForGivewpAdmin.php:216
+msgid "Criptocurrency:"
+msgstr ""
+
+#: Admin/LkngcCryptocurrencyForGivewpAdmin.php:234
+msgid "Activation Error:"
+msgstr ""
+
+#: Admin/LkngcCryptocurrencyForGivewpAdmin.php:235
+msgid "You must have"
+msgstr ""
+
+#: Admin/LkngcCryptocurrencyForGivewpAdmin.php:238
+msgid "plugin installed and activated for the Give Cryptocurrency add-on to activate"
+msgstr ""
+
+#: Admin/LkngcCryptocurrencyForGivewpAdmin.php:298
+msgid "Carteiras"
+msgstr ""
+
+#: Admin/LkngcCryptocurrencyForGivewpAdmin.php:309
+msgid "Margem de erro"
+msgstr ""
+
+#: Admin/LkngcCryptocurrencyForGivewpAdmin.php:316
+msgid "Depuração"
+msgstr ""
+
+#: Admin/LkngcCryptocurrencyForGivewpAdmin.php:389
 msgid "[Query result]: Request error - Unable to verify"
 msgstr ""
 
-msgid "Unauthenticated section"
+#: Admin/LkngcCryptocurrencyForGivewpAdmin.php:422
+msgid "Paste the full Bitcoin address that will receive the donations."
+msgstr ""
+
+#: Admin/LkngcCryptocurrencyForGivewpAdmin.php:423
+msgid "Paste the full Ethereum address that will receive the donations."
+msgstr ""
+
+#: Admin/LkngcCryptocurrencyForGivewpAdmin.php:424
+msgid "When enabled, small differences between the expected and the received amount are accepted."
+msgstr ""
+
+#: Admin/LkngcCryptocurrencyForGivewpAdmin.php:425
+msgid "Type a percentage between 1 and 100. Example: 2 means a 2% tolerance."
+msgstr ""
+
+#: Admin/LkngcCryptocurrencyForGivewpAdmin.php:426
+msgid "Writes the gateway steps to the Give logs. Keep it disabled on production."
+msgstr ""
+
+#: Admin/LkngcCryptocurrencyForGivewpAdmin.php:427
+msgid "Also prints the gateway details to the browser console."
+msgstr ""
+
+#: Admin/LkngcCryptocurrencyForGivewpAdmin.php:430
+msgid "Enter the Bitcoin wallet that will receive the donations."
+msgstr ""
+
+#: Admin/LkngcCryptocurrencyForGivewpAdmin.php:431
+msgid "Enter the Ethereum wallet that will receive the donations."
+msgstr ""
+
+#: Admin/LkngcCryptocurrencyForGivewpAdmin.php:432
+msgid "Tolerate small differences between the expected and the received amount."
+msgstr ""
+
+#: Admin/LkngcCryptocurrencyForGivewpAdmin.php:433
+msgid "Percentage of tolerance applied when matching transactions."
+msgstr ""
+
+#: Admin/LkngcCryptocurrencyForGivewpAdmin.php:434
+msgid "Saves the transaction history to the logs."
+msgstr ""
+
+#: Admin/LkngcCryptocurrencyForGivewpAdmin.php:435
+msgid "Prints gateway details in the browser console."
+msgstr ""
+
+#: Admin/templates/lkngc-admin-sidebar-card.php:31
+msgid "ATUALIZADO:"
+msgstr ""
+
+#: Admin/templates/lkngc-admin-sidebar-card.php:32
+msgid "Transaction verification now supports an error margin, tolerating small differences between the expected and the received amount."
+msgstr ""
+
+#: Admin/templates/lkngc-admin-sidebar-card.php:35
+#: Admin/templates/lkngc-admin-sidebar-card.php:39
+msgid "NOVO:"
+msgstr ""
+
+#: Admin/templates/lkngc-admin-sidebar-card.php:36
+msgid "Automatic confirmation by reading the blockchain, with QR Code and wallet copy on the donation screen."
+msgstr ""
+
+#: Admin/templates/lkngc-admin-sidebar-card.php:40
+msgid "Exchange rate updated on the fly, so the donor always pays the right amount in Bitcoin or Ethereum."
+msgstr ""
+
+#: Admin/templates/lkngc-admin-sidebar-card.php:54
+msgid "Documentação"
+msgstr ""
+
+#: Admin/templates/lkngc-admin-sidebar-card.php:57
+msgid "Hosting"
+msgstr ""
+
+#: Admin/templates/lkngc-admin-sidebar-card.php:62
+msgid "WP Plugin"
+msgstr ""
+
+#: Admin/templates/lkngc-admin-sidebar-card.php:65
+msgid "Suporte WP"
+msgstr ""
+
+#: Admin/templates/lkngc-admin-sidebar-card.php:72
+msgid "Avaliar o plugin"
+msgstr ""
+
+#: Admin/templates/lkngc-admin-sidebar-card.php:109
+msgid "Turbine o GiveWP com Plugins"
+msgstr ""
+
+#: Admin/templates/lkngc-admin-sidebar-card.php:112
+msgid "Leve suas doações para o próximo nível com soluções completas. Aceite PagSeguro, Mercado Pago, Criptomoedas e PIX. Ofereça suporte a multimoedas e muito mais, tudo integrado diretamente ao seu WordPress!"
+msgstr ""
+
+#: Admin/templates/lkngc-admin-sidebar-card.php:115
+msgid "Suporte"
+msgstr ""
+
+#: Admin/templates/lkngc-admin-sidebar-card.php:116
+msgid "Saiba mais"
+msgstr ""
+
+#: Includes/CryptoApi.php:69
+#: Includes/CryptoApi.php:232
+#: Includes/CryptoApi.php:296
+#: Includes/CryptoApi.php:302
+msgid "[Query result]: Unrecognized transaction on blockchain"
+msgstr ""
+
+#: Includes/CryptoApi.php:73
+#: Includes/CryptoApi.php:152
+#: Public/LkngcCryptocurrencyForGivewpBitcoin.php:139
+#: Public/LkngcCryptocurrencyForGivewpEthereum.php:139
+msgid "Pending payment"
+msgstr ""
+
+#: Includes/CryptoApi.php:130
+#: Includes/CryptoVerifier.php:470
+#: Includes/CryptoVerifier.php:508
+msgid "Completed"
+msgstr ""
+
+#: Includes/CryptoApi.php:289
+msgid "[Query result]: Payment confirmed"
+msgstr ""
+
+#: Includes/CryptoApi.php:304
+msgid "Unauthenticated session"
+msgstr ""
+
+#. translators: %d: minutos de espera.
+#: Includes/CryptoVerifier.php:404
+#, php-format
+msgid "Verificação automática encerrada: o prazo de %d minutos venceu. Se o pagamento foi realizado, confirme manualmente com o botão \"Consultar transação\"."
+msgstr ""
+
+#: Includes/CryptoVerifier.php:509
+#: Public/LkngcCryptocurrencyForGivewpBitcoin.php:140
+#: Public/LkngcCryptocurrencyForGivewpEthereum.php:140
+msgid "Completed payment"
+msgstr ""
+
+#: Public/LkngcCryptocurrencyForGivewpBitcoin.php:67
+#: Public/LkngcCryptocurrencyForGivewpEthereum.php:67
+msgid "Notice:"
+msgstr ""
+
+#: Public/LkngcCryptocurrencyForGivewpBitcoin.php:68
+#: Public/LkngcCryptocurrencyForGivewpEthereum.php:68
+msgid "CryptoCurrency is not enabled for the classic and multistep form!"
+msgstr ""
+
+#: Public/LkngcCryptocurrencyForGivewpBitcoin.php:294
+msgid "Wallet Bitcoin Invalid or Empty."
+msgstr ""
+
+#: Public/LkngcCryptocurrencyForGivewpEthereum.php:295
+msgid "Wallet Ethereum Invalid or Empty."
 msgstr ""

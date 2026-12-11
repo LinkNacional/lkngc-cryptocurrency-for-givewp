@@ -13,6 +13,7 @@ use Give\Framework\PaymentGateways\Commands\PaymentPending;
 use Give\Framework\PaymentGateways\Exceptions\PaymentGatewayException;
 use Lkngc\CryptocurrencyForGivewp\PublicView\LkngcCryptocurrencyForGivewpBitcoin;
 use Lkngc\CryptocurrencyForGivewp\PublicView\LkngcCryptocurrencyForGivewpEthereum;
+use Lkngc\CryptocurrencyForGivewp\Includes\CryptoVerifier;
 use Lkngc_Give_Stub_Store;
 
 /**
@@ -27,6 +28,7 @@ final class CreatePaymentTest extends TestCase {
     protected function setUp(): void {
         parent::setUp();
         $this->given_default_configs();
+        \Lkngc_AS_Stub_Store::reset();
     }
 
     /**
@@ -269,5 +271,51 @@ final class CreatePaymentTest extends TestCase {
             \Give\Framework\PaymentGateways\Commands\PaymentRefunded::class,
             $command
         );
+    }
+
+    /**
+     * Doação pendente precisa sair da criacao JA agendada para verificacao.
+     * Sem isso o pagamento fica pendente para sempre e depende de um humano.
+     *
+     * @dataProvider currency_provider
+     */
+    public function test_doacao_pendente_agenda_verificacao_automatica(
+        string $class,
+        string $coin,
+        string $scheme,
+        string $wallet
+    ): void {
+        $this->mock_blockcypher( array() );
+
+        ( new $class() )->createPayment( new Donation( 510 ), array( 'cryptoValue' => '0,00009126' ) );
+
+        $this->assertCount( 1, \Lkngc_AS_Stub_Store::$actions, 'Doacao pendente precisa agendar a verificacao.' );
+        $this->assertSame( CryptoVerifier::HOOK, \Lkngc_AS_Stub_Store::$actions[0]['hook'] );
+        $this->assertSame( array( 510 ), \Lkngc_AS_Stub_Store::$actions[0]['args'] );
+    }
+
+    /**
+     * Doação que ja nasce completa nao precisa agendar nada.
+     *
+     * @dataProvider currency_provider
+     */
+    public function test_doacao_completa_nao_agenda_verificacao(
+        string $class,
+        string $coin,
+        string $scheme,
+        string $wallet
+    ): void {
+        $this->mock_blockcypher( array(
+            array(
+                'total'     => 10000,
+                'fees'      => 0,
+                'addresses' => array( $wallet ),
+                'hash'      => 'hash-pronto',
+            ),
+        ) );
+
+        ( new $class() )->createPayment( new Donation( 511 ), array( 'cryptoValue' => '10000' ) );
+
+        $this->assertCount( 0, \Lkngc_AS_Stub_Store::$actions, 'Completa nao tem o que verificar.' );
     }
 }

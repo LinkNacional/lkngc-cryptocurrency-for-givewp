@@ -17,26 +17,20 @@
       // The ID of donation for request body.
       const donationId = siteUrl.get('id')
 
-      // The crypto value of donation for request body.
-      const crypValue = $('#lkn-give-criptocurrency-meta-cryptvalue').contents().last().text().trim()
-      const crypto = $('#lkn-give-criptocurrency-crypto').contents().last().text().trim()
-
-      // The wallet of donation for request body.
-      const wallet = $('#lkn-give-criptocurrency-meta-wallet').contents().last().text().trim()
-
-      // The token via wp_localize.
-      const token = window.lknCryptoGlobal.token
+      // Nonce da doacao aberta na tela (wp_localize). Substituiu o token por
+      // hora, que valia para o site inteiro.
+      const nonce = window.lknCryptoGlobal.nonce
 
       // The error message via wp_localize.
       const msgError = window.lknCryptoGlobal.msg_error
 
-      // Make json body.
+      /*
+       * Carteira, valor e moeda nao vao mais no corpo: o servidor le do meta
+       * da doacao. Mandar do cliente permitia apontar para carteira propria.
+       */
       const body = {
-        crypto_type: crypto,
-        crypt_value: crypValue,
-        wallet_regist: wallet,
         donation_id: donationId,
-        token
+        nonce
       }
 
       // Runs when button is clicked.
@@ -62,7 +56,7 @@
 
           // If error, show the alert with error message.
           error: function () {
-            console.log('Error')
+            alert(msgError + '.')
             // After finished the request, enable the button.
             $('#lkn-give-criptocurrency-consult-transaction').removeAttr('disabled')
           }

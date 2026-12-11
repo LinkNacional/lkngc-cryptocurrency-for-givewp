@@ -6,7 +6,7 @@ on:
 env:
   PLUGIN_NAME: lkngc-cryptocurrency-for-givewp
   PHP_VERSION: "8.1"
-  DEPLOY_TAG: "4.0.4"
+  DEPLOY_TAG: "4.1.0"
 
 jobs:
   deploy-to-wp:

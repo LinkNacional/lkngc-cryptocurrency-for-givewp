@@ -131,12 +131,19 @@ final class LkngcCryptocurrencyForGivewp {
     private function define_admin_hooks(): void {
         $plugin_admin = new LkngcCryptocurrencyForGivewpAdmin($this->get_plugin_name(), $this->get_version());
         $this->loader->add_filter('plugin_action_links_' . LKNGC_GIVE_CRYPTOCURRENCY_FOR_GIVEWP_BASENAME, 'Lkngc\CryptocurrencyForGivewp\Includes\LkngcCryptocurrencyForGivewpHelper', 'plugin_row_meta', 10, 2);
+        $this->loader->add_action('admin_enqueue_scripts', $plugin_admin, 'enqueue_styles');
         $this->loader->add_action('admin_enqueue_scripts', $plugin_admin, 'enqueue_scripts');
         $this->loader->add_action('give_view_donation_details_billing_after', $plugin_admin, 'lkngc_cryptocurrency_for_givewp_donation_details');
         $this->loader->add_action('givewp_register_payment_gateway', $this, 'new_gateway_register');
         $this->loader->add_filter('give_get_settings_gateways', $plugin_admin, 'lkngc_add_setting_into_new_section');
         $this->loader->add_filter('give_get_sections_gateways', $plugin_admin, 'lkngc_new_setting_section');
         $this->loader->add_action( 'rest_api_init', $this, 'lkngc_give_crypto_register_routes' );
+
+        /*
+         * Listener da acao agendada de verificacao. Sem isto o agendamento
+         * existiria e ninguem escutaria: a doacao ficaria pendente para sempre.
+         */
+        $this->loader->add_action( CryptoVerifier::HOOK, CryptoVerifier::class, 'verify' );
     }
 
     /**
@@ -209,11 +216,21 @@ final class LkngcCryptocurrencyForGivewp {
         $paymentGatewayRegister->registerGateway('Lkngc\CryptocurrencyForGivewp\PublicView\LkngcCryptocurrencyForGivewpEthereum');
     }
 
+    /**
+     * Rota usada pelo botao "Consult Transaction" da tela de doacao.
+     *
+     * A rota era publica (`permission_callback => __return_empty_string()`):
+     * qualquer visitante podia fecha-la mandando a propria carteira. Agora
+     * exige a mesma permissao da tela de doacoes do Give, e o handler ainda
+     * valida um nonce atrelado a doacao.
+     */
     public function lkngc_give_crypto_register_routes(): void {
         register_rest_route('lkngc-cryptocurrency-for-givewp-verification/v1', '/notification', array(
             'methods' => 'POST',
             'callback' => array('Lkngc\CryptocurrencyForGivewp\Includes\CryptoApi', 'btn_transaction_verification'),
-            'permission_callback' => __return_empty_string(),
+            'permission_callback' => function (): bool {
+                return current_user_can('view_give_payments');
+            },
         ));
     }
 }
