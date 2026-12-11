@@ -11,6 +11,7 @@ namespace Lkngc\CryptocurrencyForGivewp\Tests;
 use Lkngc\CryptocurrencyForGivewp\Includes\LkngcCryptocurrencyForGivewp;
 use Lkngc\CryptocurrencyForGivewp\Includes\LkngcCryptocurrencyForGivewpActivator;
 use Lkngc\CryptocurrencyForGivewp\Includes\LkngcCryptocurrencyForGivewpDeactivator;
+use Lkngc\CryptocurrencyForGivewp\Includes\CryptoVerifier;
 use Lkngc\CryptocurrencyForGivewp\Includes\LkngcCryptocurrencyForGivewpLoader;
 use Lkngc\CryptocurrencyForGivewp\Includes\LkngcCryptocurrencyForGivewpi18n;
 
@@ -57,6 +58,13 @@ final class PluginCoreTest extends TestCase {
         $this->assertNotFalse( has_filter( 'give_get_sections_gateways' ) );
         $this->assertNotFalse(
             has_filter( 'plugin_action_links_' . LKNGC_GIVE_CRYPTOCURRENCY_FOR_GIVEWP_BASENAME )
+        );
+
+        // Acao agendada sem listener nao roda: o agendamento existiria e
+        // ninguem escutaria.
+        $this->assertNotFalse(
+            has_action( CryptoVerifier::HOOK ),
+            'O hook da verificacao automatica precisa estar registrado.'
         );
     }
 

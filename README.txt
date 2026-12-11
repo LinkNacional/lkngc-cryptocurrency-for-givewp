@@ -5,7 +5,7 @@ Donate link: https://www.linknacional.com.br/wordpress/plugins/
 Tags: givewp, donation, cryptocurrency, bitcoin, ethereum  
 Requires at least: 5.7  
 Tested up to: 7.1  
-Stable tag: 4.0.4  
+Stable tag: 4.1.0
 Requires PHP: 8.1  
 License: GPL-3.0+  
 License URI: http://www.gnu.org/licenses/gpl-3.0.html

@@ -144,12 +144,15 @@ final class AdminLayoutTest extends TestCase {
      * O nav interno tem duas abas (Geral e Depuracao) e cada uma mostra
      * apenas os campos do seu grupo, como no Pix.
      */
-    public function test_menu_tem_duas_abas_geral_e_depuracao(): void
+    public function test_menu_tem_abas_de_carteiras_margem_e_depuracao(): void
     {
         $php = (string) file_get_contents( $this->plugin_file( 'Admin/LkngcCryptocurrencyForGivewpAdmin.php' ) );
 
-        $this->assertMatchesRegularExpression( "/'geral'\s*=>/", $php, 'Aba Geral ausente no mapa.' );
+        $this->assertMatchesRegularExpression( "/'carteiras'\s*=>/", $php, 'Aba Carteiras ausente no mapa.' );
+        $this->assertMatchesRegularExpression( "/'margem'\s*=>/", $php, 'Aba da margem de erro ausente no mapa.' );
         $this->assertMatchesRegularExpression( "/'debug'\s*=>/", $php, 'Aba Depuracao ausente no mapa.' );
+        /* "Geral" nao descreve enable_error_margin/error_margin. */
+        $this->assertDoesNotMatchRegularExpression( "/'geral'\s*=>/", $php, 'A aba "Geral" precisa sair do mapa.' );
         $this->assertStringContainsString( 'data-tab="', $php, 'O menu precisa renderizar o data-tab.' );
         $this->assertStringNotContainsString( 'data-target=', $php, 'O menu antigo (scroll por campo) precisa sair.' );
     }
@@ -165,13 +168,22 @@ final class AdminLayoutTest extends TestCase {
         foreach ( array(
             'lkn_give_cryptocurrency_bitcoin_wallet',
             'lkn_give_cryptocurrency_ethereum_wallet',
+        ) as $field ) {
+            $this->assertMatchesRegularExpression(
+                "/'carteiras'\s*=>\s*array\(.*?'" . preg_quote( $field, '/' ) . "'/s",
+                $js,
+                "Campo {$field} deveria estar na aba Carteiras."
+            );
+        }
+
+        foreach ( array(
             'lkn_give_cryptocurrency_enable_error_margin',
             'lkn_give_cryptocurrency_error_margin',
         ) as $field ) {
             $this->assertMatchesRegularExpression(
-                "/'geral'\s*=>\s*array\(.*?'" . preg_quote( $field, '/' ) . "'/s",
+                "/'margem'\s*=>\s*array\(.*?'" . preg_quote( $field, '/' ) . "'/s",
                 $js,
-                "Campo {$field} deveria estar na aba Geral."
+                "Campo {$field} deveria estar na aba Margem de erro."
             );
         }
 
@@ -185,6 +197,44 @@ final class AdminLayoutTest extends TestCase {
                 "Campo {$field} deveria estar na aba Depuracao."
             );
         }
+    }
+
+    /**
+     * Aba propria para as carteiras: com a unificacao dos gateways o FREE
+     * entrega Bitcoin/Ethereum e o PRO entrega Waves, entao as carteiras
+     * ganham um lugar so delas em vez de ficarem espalhadas na Geral.
+     */
+    public function test_existe_aba_de_carteiras_com_as_carteiras_do_free(): void
+    {
+        $php = (string) file_get_contents( $this->plugin_file( 'Admin/LkngcCryptocurrencyForGivewpAdmin.php' ) );
+
+        $this->assertMatchesRegularExpression( "/'carteiras'\\s*=>\\s*array\\(/", $php, 'Aba Carteiras ausente no mapa.' );
+        $this->assertMatchesRegularExpression(
+            "/'carteiras'\\s*=>\\s*array\\(.*?'lkn_give_cryptocurrency_bitcoin_wallet'/s",
+            $php,
+            'Bitcoin deveria estar na aba Carteiras.'
+        );
+        $this->assertMatchesRegularExpression(
+            "/'carteiras'\\s*=>\\s*array\\(.*?'lkn_give_cryptocurrency_ethereum_wallet'/s",
+            $php,
+            'Ethereum deveria estar na aba Carteiras.'
+        );
+        /*
+         * Nao pode continuar duplicada na Geral: senao o campo some do filtro.
+         * O bloco da Geral e isolado antes de olhar, porque o mesmo id aparece
+         * legitimamente nos mapas de subtitles/descriptions mais abaixo.
+         */
+        $margem = '';
+        if ( preg_match( "/'margem'\\s*=>\\s*array\\((.*?)\\),/s", $php, $m ) ) {
+            $margem = $m[1];
+        }
+
+        $this->assertNotSame( '', $margem, 'Nao consegui isolar o bloco da aba Margem de erro.' );
+        $this->assertStringNotContainsString(
+            'lkn_give_cryptocurrency_bitcoin_wallet',
+            $margem,
+            'Bitcoin nao pode continuar na aba Margem de erro.'
+        );
     }
 
     /**
@@ -210,7 +260,7 @@ final class AdminLayoutTest extends TestCase {
         $php = (string) file_get_contents( $this->plugin_file( 'Admin/LkngcCryptocurrencyForGivewpAdmin.php' ) );
 
         $this->assertStringContainsString( 'lkngc_cryptocurrency_tab_fields', $php, 'Filtro das abas ausente.' );
-        $this->assertMatchesRegularExpression( "/'geral'\s*=>\s*array\(/", $php, 'Aba Geral ausente no mapa.' );
+        $this->assertMatchesRegularExpression( "/'margem'\s*=>\s*array\(/", $php, 'Aba Margem de erro ausente no mapa.' );
         $this->assertMatchesRegularExpression( "/'debug'\s*=>\s*array\(/", $php, 'Aba Depuracao ausente no mapa.' );
         $this->assertStringContainsString( 'data-tab="', $php, 'O menu precisa renderizar o data-tab.' );
     }

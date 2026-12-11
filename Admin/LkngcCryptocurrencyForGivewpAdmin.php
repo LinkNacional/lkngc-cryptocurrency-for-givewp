@@ -246,6 +246,29 @@ final class LkngcCryptocurrencyForGivewpAdmin {
      *
      * @return bool
      */
+    /**
+     * Nonce da doacao aberta na tela de detalhe, ou string vazia.
+     *
+     * O botao "Consult Transaction" so existe nessa tela; em qualquer outra
+     * nao ha doacao a verificar.
+     *
+     * @return string
+     */
+    private function current_donation_nonce(): string {
+        // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- leitura read-only para montar o nonce.
+        $page = isset($_GET['page']) ? sanitize_key(wp_unslash($_GET['page'])) : '';
+        // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- idem acima.
+        $view = isset($_GET['view']) ? sanitize_key(wp_unslash($_GET['view'])) : '';
+        // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- idem acima.
+        $donationId = isset($_GET['id']) ? absint(wp_unslash($_GET['id'])) : 0;
+
+        if ('give-payment-history' !== $page || 'view-payment-details' !== $view || $donationId <= 0) {
+            return '';
+        }
+
+        return wp_create_nonce('lkngc_verify_donation_' . $donationId);
+    }
+
     private function is_plugin_settings_page(): bool {
         // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- leitura read-only usada apenas para decidir enqueue de asset.
         $page = isset($_GET['page']) ? sanitize_key(wp_unslash($_GET['page'])) : '';
@@ -266,11 +289,25 @@ final class LkngcCryptocurrencyForGivewpAdmin {
      */
     public function get_tab_map(): array {
         $tabs = array(
-            'geral' => array(
-                'label' => __('Geral', 'lkngc-cryptocurrency-for-givewp'),
+            /*
+             * Carteiras ganharam aba propria: com os gateways unificados o FREE
+             * entrega Bitcoin/Ethereum e o PRO entra apenas com Waves, entao as
+             * carteiras ficam num lugar so em vez de espalhadas na Geral.
+             */
+            'carteiras' => array(
+                'label' => __('Carteiras', 'lkngc-cryptocurrency-for-givewp'),
                 'fields' => array(
                     'lkn_give_cryptocurrency_bitcoin_wallet',
                     'lkn_give_cryptocurrency_ethereum_wallet',
+                ),
+            ),
+            /*
+             * "Geral" nao dizia nada sobre o conteudo: estes dois campos sao a
+             * tolerancia de valor aceita entre o esperado e o recebido.
+             */
+            'margem' => array(
+                'label' => __('Margem de erro', 'lkngc-cryptocurrency-for-givewp'),
+                'fields' => array(
                     'lkn_give_cryptocurrency_enable_error_margin',
                     'lkn_give_cryptocurrency_error_margin',
                 ),
@@ -342,8 +379,13 @@ final class LkngcCryptocurrencyForGivewpAdmin {
          */
         wp_enqueue_script($this->plugin_name, plugin_dir_url(__FILE__) . 'js/lkngc-cryptocurrency-for-givewp-admin.js', array('jquery'), $this->version, true);
 
+        /*
+         * Nonce atrelado a doacao aberta na tela. Antes era um hash da hora do
+         * relogio: valia para o site inteiro e servia para fechar doacao de
+         * terceiros.
+         */
         $lknCryptoArray = array(
-            'token' => wp_hash(gmdate('dmYH') . 'notification'),
+            'nonce' => $this->current_donation_nonce(),
             'msg_error' => __('[Query result]: Request error - Unable to verify', 'lkngc-cryptocurrency-for-givewp')
         );
 

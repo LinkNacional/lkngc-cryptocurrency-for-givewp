@@ -145,7 +145,7 @@
 
   var TAB_KEYS = Object.keys(TABS)
 
-  var DEFAULT_TAB = TAB_KEYS.length ? TAB_KEYS[0] : 'geral'
+  var DEFAULT_TAB = TAB_KEYS.length ? TAB_KEYS[0] : 'carteiras'
 
   function tabOfField (fieldId) {
     var i

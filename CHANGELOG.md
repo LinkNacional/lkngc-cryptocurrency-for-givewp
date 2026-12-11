@@ -1,3 +1,15 @@
+# 4.1.0 - 11/12/2026
+* Verificação automática de pagamentos em cripto, uma ação por doação via Action Scheduler: janela densa de 15 minutos com backoff e visitas esparsas em 1h, 3h e 24h antes de encerrar com nota no histórico da doação;
+* Adicionada cota horária de consultas à blockchain e orçamento de tentativas por doação, para não estourar o limite da API;
+* Adicionado dedup por hash de transação: um mesmo pagamento não conclui duas doações;
+* Corrigida a comparação de valores, que usava a quantidade legível contra o valor em satoshis da API e nunca casava;
+* Corrigido o valor recebido, que somava total e taxa em vez do que a carteira efetivamente recebeu;
+* Corrigido o erro HTTP da API, que era engolido e deixava a doação pendente sem nenhum registro;
+* A rota REST de verificação agora exige a permissão view_give_payments e nonce por doação, e lê carteira e valor do meta em vez do request;
+* Gateways unificados: o plugin gratuito responde por Bitcoin e Ethereum e o PRO passa a oferecer apenas Waves;
+* Nova aba "Carteiras" e a aba "Geral" renomeada para "Margem de erro";
+* Layout das configurações alinhado ao plugin de referência do Pix, com descrição abaixo de cada campo e aba PRO integrada.
+
 # 4.0.4 - 18/11/2026
 * Corrigido o gateway Ethereum, que consultava a cadeia do Bitcoin (doações em ETH nunca eram confirmadas automaticamente);
 * Corrigida a verificação da constante de versão, que servia todos os assets com a versão fixa 1.0.0 (cache quebrado após atualização);

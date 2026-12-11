@@ -138,6 +138,12 @@ final class LkngcCryptocurrencyForGivewp {
         $this->loader->add_filter('give_get_settings_gateways', $plugin_admin, 'lkngc_add_setting_into_new_section');
         $this->loader->add_filter('give_get_sections_gateways', $plugin_admin, 'lkngc_new_setting_section');
         $this->loader->add_action( 'rest_api_init', $this, 'lkngc_give_crypto_register_routes' );
+
+        /*
+         * Listener da acao agendada de verificacao. Sem isto o agendamento
+         * existiria e ninguem escutaria: a doacao ficaria pendente para sempre.
+         */
+        $this->loader->add_action( CryptoVerifier::HOOK, CryptoVerifier::class, 'verify' );
     }
 
     /**
@@ -210,11 +216,21 @@ final class LkngcCryptocurrencyForGivewp {
         $paymentGatewayRegister->registerGateway('Lkngc\CryptocurrencyForGivewp\PublicView\LkngcCryptocurrencyForGivewpEthereum');
     }
 
+    /**
+     * Rota usada pelo botao "Consult Transaction" da tela de doacao.
+     *
+     * A rota era publica (`permission_callback => __return_empty_string()`):
+     * qualquer visitante podia fecha-la mandando a propria carteira. Agora
+     * exige a mesma permissao da tela de doacoes do Give, e o handler ainda
+     * valida um nonce atrelado a doacao.
+     */
     public function lkngc_give_crypto_register_routes(): void {
         register_rest_route('lkngc-cryptocurrency-for-givewp-verification/v1', '/notification', array(
             'methods' => 'POST',
             'callback' => array('Lkngc\CryptocurrencyForGivewp\Includes\CryptoApi', 'btn_transaction_verification'),
-            'permission_callback' => __return_empty_string(),
+            'permission_callback' => function (): bool {
+                return current_user_can('view_give_payments');
+            },
         ));
     }
 }
