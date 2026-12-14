@@ -5,7 +5,7 @@ Donate link: https://www.linknacional.com.br/wordpress/plugins/
 Tags: givewp, donation, cryptocurrency, bitcoin, ethereum  
 Requires at least: 5.7  
 Tested up to: 7.1  
-Stable tag: 4.0.4  
+Stable tag: 4.1.0  
 Requires PHP: 8.1  
 License: GPL-3.0+  
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -128,6 +128,18 @@ A: Yes — tested up to [WordPress](https://www.linknacional.com.br/wordpress/) 
 
 == Changelog ==
 
+= 4.1.0 - 11/12/2026 =
+* New: automatic cryptocurrency payment verification, one Action Scheduler action per donation: 15-minute dense window with backoff plus sparse visits at 1h, 3h and 24h before closing with a note on the donation history.
+* New: hourly blockchain query quota and per-donation attempt budget, so the API limit is not exceeded.
+* New: transaction hash dedup — one payment cannot complete two donations.
+* Fix: the amount comparison used the human-readable amount against the API satoshi value and never matched.
+* Fix: the received amount summed total and fee instead of what the wallet actually received.
+* Fix: the API HTTP error was swallowed and left the donation pending with no log.
+* Tweak: the REST verification route now requires the view_give_payments capability and a per-donation nonce, and reads the wallet and amount from the donation meta instead of the request.
+* Tweak: gateways unified — the free plugin handles Bitcoin and Ethereum and the PRO plugin now offers only Waves.
+* Tweak: new "Wallets" tab and the "General" tab renamed to "Error margin".
+* Tweak: settings layout aligned with the Pix reference plugin, with a description below each field and the PRO tab integrated.
+
 = 4.0.4 - 18/11/2026 =
 * Fix: the Ethereum gateway queried the Bitcoin chain, so ETH donations were never confirmed automatically.
 * Fix: the version constant check used a name that does not exist, which served every asset with the fixed version 1.0.0 (broken cache busting after updates).
@@ -207,6 +219,10 @@ A: Yes — tested up to [WordPress](https://www.linknacional.com.br/wordpress/) 
 * Plugin release.
 
 == Upgrade Notice ==
+
+= 4.1.0 =
+
+* New automatic payment verification with deadline and dedup, REST route hardened, unified gateways and settings layout aligned with the Pix plugin. Recommended update.
 
 = 4.0.4 =
 

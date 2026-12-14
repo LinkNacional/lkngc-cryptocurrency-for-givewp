@@ -6,7 +6,7 @@ on:
 env:
   PLUGIN_NAME: lkngc-cryptocurrency-for-givewp
   PHP_VERSION: "8.1"
-  DEPLOY_TAG: "4.0.4"
+  DEPLOY_TAG: "4.1.0"
 
 jobs:
   deploy-to-wp:
@@ -34,6 +34,8 @@ jobs:
           mkdir -p build
           mv ./Admin ./Includes ./languages ./Public composer.json *.php *.txt ./build
           cp -r vendor ./build/vendor
+          # .po/.mo/.json sao insumo de traducao: ficam no Git e saem do pacote; so o .pot vai
+          rm -f ./build/languages/*.po ./build/languages/*.mo ./build/languages/*.json
           find ./build -type f -exec chmod 0644 {} +
           find ./build -type d -exec chmod 0755 {} +
 

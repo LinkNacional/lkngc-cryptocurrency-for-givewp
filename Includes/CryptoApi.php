@@ -171,17 +171,31 @@ final class CryptoApi {
 
             $params = $request->get_params();
 
-            $verify_token = wp_hash(gmdate('dmYH') . 'notification');
+            /*
+             * Nonce atrelado a UMA doacao. Antes o "token" era um hash da hora
+             * do relogio: valia para o site inteiro e servia para fechar
+             * qualquer doacao, inclusive de terceiros.
+             */
+            $donationId = isset($params['donation_id']) ? absint($params['donation_id']) : 0;
+            $nonce = isset($params['nonce']) ? sanitize_text_field($params['nonce']) : '';
 
-            $auth_token = isset($params['token']) ? sanitize_text_field($params['token']) : '';
+            if ($donationId > 0 && wp_verify_nonce($nonce, 'lkngc_verify_donation_' . $donationId)) {
+                /*
+                 * Carteira, valor e moeda vem do META da doacao, nunca do
+                 * request: quem chama nao escolhe para onde olhar.
+                 */
+                $responseMeta = json_decode((string) give_get_payment_meta($donationId, 'lkngc_cryptocurrency_for_givewp_response'), true);
 
-            $donationId = isset($params['donation_id']) ? sanitize_text_field($params['donation_id']) : '';
-            $totalCryptoDec = isset($params['crypt_value']) ? sanitize_text_field($params['crypt_value']) : '';
-            $wallet = isset($params['wallet_regist']) ? sanitize_text_field($params['wallet_regist']) : '';
-            $cryptoType = isset($params['crypto_type']) ? sanitize_text_field($params['crypto_type']) : '';
+                if (! is_array($responseMeta)) {
+                    $responseMeta = array();
+                }
 
-            if ($verify_token === $auth_token) {
-                if ('' !== $donationId && '' !== $totalCryptoDec && '' !== $wallet) {
+                $wallet = isset($responseMeta['wallet']) ? sanitize_text_field((string) $responseMeta['wallet']) : '';
+                $totalCryptoDec = isset($responseMeta['totalCrypto']) ? sanitize_text_field((string) $responseMeta['totalCrypto']) : '';
+                $cryptoType = isset($responseMeta['crypto']) ? sanitize_text_field((string) $responseMeta['crypto'])
+                    : (isset($responseMeta['cripto']) ? sanitize_text_field((string) $responseMeta['cripto']) : '');
+
+                if ('' !== $totalCryptoDec && '' !== $wallet && '' !== $cryptoType) {
                     $meta = give_get_payment_meta($donationId, '_give_payment_gateway');
 
                     // Get the gateway identifier: ethereum or bitcoin.

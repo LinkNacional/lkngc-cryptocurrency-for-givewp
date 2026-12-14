@@ -1,0 +1,561 @@
+# Translation of Plugins - Cryptocurrency Payment for GiveWP - Stable Readme (latest release) in Portuguese (Brazil)
+# This file is distributed under the same license as the Plugins - Cryptocurrency Payment for GiveWP - Stable Readme (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-12-14 09:55:00-0300\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"Generator: Link Nacional\n"
+"Language: pt_BR\n"
+"Project-Id-Version: Plugins - Cryptocurrency Payment for GiveWP - Stable Readme (latest release)\n"
+
+#. Found in description paragraph.
+#, gp-priority: high
+msgid "Accept Bitcoin and Ethereum donations with QR Code and automatic blockchain confirmation — no third-party checkout."
+msgstr "Aceite doações em Bitcoin e Ethereum com QR Code e confirmação automática na blockchain — sem checkout de terceiros."
+
+#. Plugin name.
+#, gp-priority: high
+msgid "Cryptocurrency Payment for GiveWP"
+msgstr "Cryptocurrency Payment for GiveWP"
+
+#. Found in description paragraph.
+msgid "This plugin bundles the following third-party library:"
+msgstr "Este plugin inclui a seguinte biblioteca de terceiros:"
+
+#. Found in description paragraph.
+msgid "** Recommended Plugins **\n* <a href=\"https://wordpress.org/plugins/integration-rede-for-woocommerce/\">Rede Itaú for WooCommerce</a> - Accept PIX, credit and debit cards in your <a href=\"https://www.linknacional.com.br/wordpress/woocommerce/\">WooCommerce</a> store.\n* <a href=\"https://wordpress.org/plugins/woo-better-shipping-calculator-for-brazil/\">Shipping Calculator for Brazil</a> - Provide accurate freight calculation for Brazilian addresses directly in your <a href=\"https://www.linknacional.com.br/wordpress/woocommerce/\">WooCommerce</a> checkout.\n* <a href=\"https://wordpress.org/plugins/invoice-payment-for-woocommerce/\">Link Invoice Payment for WooCommerce</a> - Integrate custom payment methods and offer invoice-based payments in your <a href=\"https://www.linknacional.com.br/wordpress/woocommerce/\">WooCommerce</a> store."
+msgstr "** Plugins recomendados **\n* <a href=\"https://wordpress.org/plugins/integration-rede-for-woocommerce/\">Rede Itaú for WooCommerce</a> - Aceite PIX, cartões de crédito e débito na sua loja <a href=\"https://www.linknacional.com.br/wordpress/woocommerce/\">WooCommerce</a>.\n* <a href=\"https://wordpress.org/plugins/woo-better-shipping-calculator-for-brazil/\">Shipping Calculator for Brazil</a> - Cálculo preciso de frete para endereços brasileiros direto no seu checkout <a href=\"https://www.linknacional.com.br/wordpress/woocommerce/\">WooCommerce</a>.\n* <a href=\"https://wordpress.org/plugins/invoice-payment-for-woocommerce/\">Link Invoice Payment for WooCommerce</a> - Integre formas de pagamento personalizadas e ofereça pagamentos por fatura na sua loja <a href=\"https://www.linknacional.com.br/wordpress/woocommerce/\">WooCommerce</a>."
+
+#. Found in description paragraph.
+msgid "The plugin keeps the donation flow inside your <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> forms (classic and legacy templates), converts the donation amount using the current exchange rate and checks every received transaction against the expected amount and destination wallet."
+msgstr "O plugin mantém o fluxo de doação dentro dos seus formulários <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> (templates clássico e legado), converte o valor da doação usando a cotação atual e confere cada transação recebida contra o valor esperado e a carteira de destino."
+
+#. Found in description paragraph.
+msgid "<a href=\"https://www.linknacional.com.br/wordpress/\">WordPress</a> integration <a href=\"https://www.linknacional.com.br/wordpress/givewp/criptomoedas/\">Cryptocurrency Payment for GiveWP</a> adds Bitcoin and Ethereum as native payment gateways to <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a>. The donor picks the cryptocurrency, gets a QR Code with the exact amount, pays from any wallet and the donation is confirmed by reading the blockchain — the money goes straight to your wallet, with no intermediary and no chargeback."
+msgstr "<a href=\"https://www.linknacional.com.br/wordpress/\">WordPress</a> integração <a href=\"https://www.linknacional.com.br/wordpress/givewp/criptomoedas/\">Cryptocurrency Payment for GiveWP</a> adiciona Bitcoin e Ethereum como gateways de pagamento nativos ao <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a>. O doador escolhe a criptomoeda, recebe um QR Code com o valor exato, paga de qualquer carteira e a doação é confirmada pela leitura da blockchain — o dinheiro vai direto para a sua carteira, sem intermediário e sem chargeback."
+
+#. Found in description list item.
+msgid "<strong>QR Code JS</strong> by davidshimjs: generates the payment QR Code on the front end, so the wallet address and the amount never leave the donor's browser to a third-party image service. Source: <a href=\"https://github.com/davidshimjs/qrcodejs\">davidshimjs/qrcodejs</a> (MIT license)."
+msgstr "<strong>QR Code JS</strong> de davidshimjs: gera o QR Code de pagamento no front end, para que o endereço da carteira e o valor nunca saiam do navegador do doador para um serviço de imagens de terceiros. Fonte: <a href=\"https://github.com/davidshimjs/qrcodejs\">davidshimjs/qrcodejs</a> (licença MIT)."
+
+#. Found in description list item.
+msgid "Optionally reorder the gateways and set one of them as default, then click on Save changes."
+msgstr "Opcionalmente reordene os gateways e defina um deles como padrão, depois clique em Salvar alterações."
+
+#. Found in description list item.
+msgid "In the same table, click on the <strong>Visual Form Builder</strong> tab and enable the gateways for the new donation form template as well."
+msgstr "Na mesma tabela, clique na aba <strong>Visual Form Builder</strong> e habilite também os gateways para o novo template de formulário de doação."
+
+#. Found in description list item.
+msgid "In the <strong>Enabled Gateways</strong> table, enable <strong>Crypto Bitcoin</strong> and/or <strong>Crypto Ethereum</strong>."
+msgstr "Na tabela <strong>Enabled Gateways</strong>, habilite <strong>Crypto Bitcoin</strong> e/ou <strong>Crypto Ethereum</strong>."
+
+#. Found in description list item.
+msgid "Still in Payment Gateways, open the <strong>Gateways</strong> tab."
+msgstr "Ainda em Payment Gateways, abra a aba <strong>Gateways</strong>."
+
+#. Found in description list item.
+msgid "Optionally enable the <strong>Debug Mode</strong> (logs in <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> → Tools → Logs) and the <strong>Advanced Debug Mode</strong> (console messages on the front end)."
+msgstr "Opcionalmente habilite o <strong>Debug Mode</strong> (logs em <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> → Ferramentas → Logs) e o <strong>Advanced Debug Mode</strong> (mensagens no console do front end)."
+
+#. Found in description list item.
+msgid "Optionally enable the <strong>Error margin</strong> and set a percentage (for example, <code>2</code> for 2%) to accept small differences between the expected and the received amount."
+msgstr "Opcionalmente habilite a <strong>Margem de erro</strong> e defina uma porcentagem (por exemplo, <code>2</code> para 2%) para aceitar pequenas diferenças entre o valor esperado e o recebido."
+
+#. Found in description list item.
+msgid "Enter the <strong>Bitcoin wallet</strong> and the <strong>Ethereum wallet</strong> that will receive the donations."
+msgstr "Informe a <strong>carteira Bitcoin</strong> e a <strong>carteira Ethereum</strong> que receberão as doações."
+
+#. Found in description list item.
+msgid "Select Payment Gateways and open the <strong>CriptoCurrencies</strong> section."
+msgstr "Selecione Payment Gateways e abra a seção <strong>CriptoCurrencies</strong>."
+
+#. Found in description list item.
+msgid "In the <a href=\"https://www.linknacional.com.br/wordpress/\">WordPress</a> sidebar, go to the <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> settings menu."
+msgstr "Na barra lateral do <a href=\"https://www.linknacional.com.br/wordpress/\">WordPress</a>, vá até o menu de configurações do <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a>."
+
+#. Found in description list item.
+msgid "Multi-currency: the exchange rate follows the currency configured in <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a>."
+msgstr "Multimoedas: a cotação acompanha a moeda configurada no <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a>."
+
+#. Found in description list item.
+msgid "Debug log integrated with the <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> logs."
+msgstr "Log de depuração integrado aos logs do <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a>."
+
+#. Found in description list item.
+msgid "Donation details block in the <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> donation screen, with a \"Consult Transaction\" button to re-check the blockchain."
+msgstr "Bloco de detalhes da doação na tela de doação do <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a>, com um botão \"Consultar transação\" para conferir a blockchain novamente."
+
+#. Found in description list item.
+msgid "Configurable error margin (percentage) for the amount comparison."
+msgstr "Margem de erro configurável (porcentagem) para a comparação de valores."
+
+#. Found in description list item.
+msgid "Transaction verification against destination wallet, amount and fees."
+msgstr "Verificação da transação contra carteira de destino, valor e taxas."
+
+#. Found in description list item.
+msgid "Amount converted to BTC/ETH with 8 and 18 decimals respectively."
+msgstr "Valor convertido para BTC/ETH com 8 e 18 decimais, respectivamente."
+
+#. Found in description list item.
+msgid "QR Code generated on the front end (no external image service)."
+msgstr "QR Code gerado no front end (sem serviço externo de imagens)."
+
+#. Found in description list item.
+msgid "Bitcoin and Ethereum gateways, enabled separately."
+msgstr "Gateways Bitcoin e Ethereum, habilitados separadamente."
+
+#. Found in description list item.
+msgid "<strong>Works with <a href=\"https://www.linknacional.com.br/wordpress/\">WordPress</a> and <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> blocks:</strong> the gateway ships its own scripts for the <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> 3.x (Visual Form Builder) donation form."
+msgstr "<strong>Funciona com blocos do <a href=\"https://www.linknacional.com.br/wordpress/\">WordPress</a> e do <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a>:</strong> o gateway traz seus próprios scripts para o formulário de doação do <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> 3.x (Visual Form Builder)."
+
+#. Found in description list item.
+msgid "<strong>Transparent for the donor:</strong> QR Code, copy-to-clipboard wallet address and a countdown timer on the payment screen."
+msgstr "<strong>Transparente para o doador:</strong> QR Code, endereço da carteira para copiar e contador de tempo na tela de pagamento."
+
+#. Found in description list item.
+msgid "<strong>Error margin:</strong> tolerate small differences between the amount sent and the amount expected (network and exchange variations)."
+msgstr "<strong>Margem de erro:</strong> tolere pequenas diferenças entre o valor enviado e o valor esperado (variações de rede e câmbio)."
+
+#. Found in description list item.
+msgid "<strong>Exchange rate on the fly:</strong> the donation amount is converted to the cryptocurrency at the moment of payment."
+msgstr "<strong>Cotação em tempo real:</strong> o valor da doação é convertido para a criptomoeda no momento do pagamento."
+
+#. Found in description list item.
+msgid "<strong>Automatic confirmation:</strong> the plugin queries the blockchain and completes the donation when a matching transaction arrives."
+msgstr "<strong>Confirmação automática:</strong> o plugin consulta a blockchain e conclui a doação quando uma transação correspondente chega."
+
+#. Found in description list item.
+msgid "<strong>Native to <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a>:</strong> two new gateways appear in <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> → Settings → Payment Gateways, ready to be enabled per form."
+msgstr "<strong>Nativo no <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a>:</strong> dois novos gateways aparecem em <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> → Configurações → Gateways de Pagamento, prontos para serem habilitados por formulário."
+
+#. Found in description list item.
+msgid "<strong>No intermediary:</strong> donations go directly to the Bitcoin or Ethereum wallet you configure."
+msgstr "<strong>Sem intermediário:</strong> as doações vão direto para a carteira Bitcoin ou Ethereum que você configurar."
+
+#. Found in description header.
+msgid "External Libraries"
+msgstr "Bibliotecas externas"
+
+#. Found in description header.
+msgid "Configuration"
+msgstr "Configuração"
+
+#. Found in description header.
+msgid "Features at a Glance"
+msgstr "Recursos em resumo"
+
+#. Found in description header.
+msgid "Why Choose Cryptocurrency Payment for GiveWP?"
+msgstr "Por que escolher o Cryptocurrency Payment for GiveWP?"
+
+#. Found in description header.
+msgid "Turn Your GiveWP Donations into Cryptocurrency"
+msgstr "Transforme suas doações do GiveWP em criptomoedas"
+
+#. Found in faq paragraph.
+msgid "Q: Is the plugin compatible with the latest <a href=\"https://www.linknacional.com.br/wordpress/\">WordPress</a> version?<br>\nA: Yes — tested up to <a href=\"https://www.linknacional.com.br/wordpress/\">WordPress</a> 7.1."
+msgstr "P: O plugin é compatível com a versão mais recente do <a href=\"https://www.linknacional.com.br/wordpress/\">WordPress</a>?<br>\nR: Sim — testado até <a href=\"https://www.linknacional.com.br/wordpress/\">WordPress</a> 7.1."
+
+#. Found in faq paragraph.
+msgid "Q: Does it work with the classic (legacy) form template?<br>\nA: Yes. In forms using the classic template the gateway renders its own markup with the QR Code, the wallet address and the confirmation buttons."
+msgstr "P: Funciona com o template de formulário clássico (legado)?<br>\nR: Sim. Em formulários com o template clássico o gateway renderiza sua própria marcação com o QR Code, o endereço da carteira e os botões de confirmação."
+
+#. Found in faq paragraph.
+msgid "Q: Does it work with the new <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> donation form (Visual Form Builder)?<br>\nA: Yes. Both gateways are registered for the <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> 3.x form, and the QR Code and the amount are rendered by the plugin scripts."
+msgstr "P: Funciona com o novo formulário de doação do <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> (Visual Form Builder)?<br>\nR: Sim. Os dois gateways são registrados para o formulário do <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> 3.x, e o QR Code e o valor são renderizados pelos scripts do plugin."
+
+#. Found in faq paragraph.
+msgid "Q: The donation stayed pending — what now?<br>\nA: Open the donation in <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> and use the <strong>Consult Transaction</strong> button in the donation details block to verify the blockchain again, after the transaction is confirmed by the network."
+msgstr "P: A doação ficou pendente — e agora?<br>\nR: Abra a doação no <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> e use o botão <strong>Consultar transação</strong> no bloco de detalhes da doação para verificar a blockchain novamente, depois que a transação for confirmada pela rede."
+
+#. Found in faq paragraph.
+msgid "Q: Do I need an account on a payment gateway?<br>\nA: No. There is no intermediary: the donation goes directly to your wallet. The plugin only reads public blockchain data and the cryptocurrency price."
+msgstr "P: Preciso de conta em um gateway de pagamento?<br>\nR: Não. Não há intermediário: a doação vai direto para a sua carteira. O plugin só lê dados públicos da blockchain e a cotação da criptomoeda."
+
+#. Found in faq paragraph.
+msgid "Q: What is the error margin for?<br>\nA: Because of exchange rate and network variations, the amount that arrives can differ by a few cents. The margin defines how much difference is still accepted before the plugin considers the transaction as not matching."
+msgstr "P: Para que serve a margem de erro?<br>\nR: Por causa das variações de câmbio e de rede, o valor que chega pode diferir em alguns centavos. A margem define quanto de diferença ainda é aceita antes de o plugin considerar a transação como não correspondente."
+
+#. Found in faq paragraph.
+msgid "Q: When is a donation marked as complete?<br>\nA: When the blockchain returns a transaction that pays the configured wallet with the expected amount (converted to BTC/ETH and, optionally, within the configured error margin)."
+msgstr "P: Quando uma doação é marcada como completa?<br>\nR: Quando a blockchain retorna uma transação que paga a carteira configurada com o valor esperado (convertido para BTC/ETH e, opcionalmente, dentro da margem de erro configurada)."
+
+#. Found in faq paragraph.
+msgid "Q: Which cryptocurrencies are supported?<br>\nA: Bitcoin (BTC) and Ethereum (ETH), each one as a separate gateway that can be enabled per form."
+msgstr "P: Quais criptomoedas são suportadas?<br>\nR: Bitcoin (BTC) e Ethereum (ETH), cada uma como um gateway separado que pode ser habilitado por formulário."
+
+#. Found in faq paragraph.
+msgid "Q: What PHP version do I need?<br>\nA: PHP 8.1 or later. The minimum is declared in the plugin header, so <a href=\"https://www.linknacional.com.br/wordpress/\">WordPress</a> blocks the activation on older versions instead of failing at runtime."
+msgstr "P: Qual versão do PHP eu preciso?<br>\nR: PHP 8.1 ou posterior. O mínimo é declarado no cabeçalho do plugin, então o <a href=\"https://www.linknacional.com.br/wordpress/\">WordPress</a> bloqueia a ativação em versões mais antigas em vez de falhar em tempo de execução."
+
+#. Found in faq paragraph.
+msgid "Q: What do I need to use this plugin?<br>\nA: You need <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> version 2.3.0 or later installed and active, and a Bitcoin and/or Ethereum wallet to receive the donations."
+msgstr "P: Do que preciso para usar este plugin?<br>\nR: Você precisa do <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> versão 2.3.0 ou posterior instalado e ativo, e uma carteira Bitcoin e/ou Ethereum para receber as doações."
+
+#. Found in faq paragraph.
+msgid "Q: What is the license of the plugin?<br>\nA: This plugin is released under the GPLv3 license."
+msgstr "P: Qual é a licença do plugin?<br>\nR: Este plugin é distribuído sob a licença GPLv3."
+
+#. Found in installation list item.
+msgid "Run:\n    <code>bash\nwp plugin activate lkngc-cryptocurrency-for-givewp</code>"
+msgstr "Execute:\n    <code>bash\nwp plugin activate lkngc-cryptocurrency-for-givewp</code>"
+
+#. Found in installation list item.
+msgid "Upload the plugin folder to <code>wp-content/plugins/</code>."
+msgstr "Envie a pasta do plugin para <code>wp-content/plugins/</code>."
+
+#. Found in installation list item.
+msgid "Activate the plugin in the <a href=\"https://www.linknacional.com.br/wordpress/\">WordPress</a> admin dashboard under Plugins."
+msgstr "Ative o plugin no painel administrativo do <a href=\"https://www.linknacional.com.br/wordpress/\">WordPress</a>, em Plugins."
+
+#. Found in installation list item.
+msgid "Upload the extracted folder to <code>wp-content/plugins/</code>."
+msgstr "Envie a pasta extraída para <code>wp-content/plugins/</code>."
+
+#. Found in installation list item.
+msgid "Extract the plugin ZIP file."
+msgstr "Extraia o arquivo ZIP do plugin."
+
+#. Found in installation list item.
+msgid "Go to <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> plugin → Settings → Payment Gateways to configure the plugin."
+msgstr "Vá em <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> → Configurações → Gateways de Pagamento para configurar o plugin."
+
+#. Found in installation list item.
+msgid "Click Install Now and then Activate."
+msgstr "Clique em Instalar agora e depois em Ativar."
+
+#. Found in installation list item.
+msgid "Click Upload Plugin and select the <code>lkngc-cryptocurrency-for-givewp.zip</code> file."
+msgstr "Clique em Enviar plugin e selecione o arquivo <code>lkngc-cryptocurrency-for-givewp.zip</code>."
+
+#. Found in installation list item.
+msgid "Navigate to Plugins → Add New."
+msgstr "Vá em Plugins → Adicionar novo."
+
+#. Found in installation header.
+msgid "3. WP-CLI Installation"
+msgstr "3. Instalação via WP-CLI"
+
+#. Found in installation header.
+msgid "2. Manual Installation via FTP"
+msgstr "2. Instalação manual via FTP"
+
+#. Found in installation header.
+msgid "1. Using the WordPress Admin Dashboard (Recommended)"
+msgstr "1. Usando o painel administrativo do WordPress (recomendado)"
+
+#. Found in description paragraph.
+msgid "This plugin connects to an API to obtain the cryptocurrency price for conversion, it's needed for transaction amount definition.\nIt sends the donation currency and the cryptocurrency used in the donation. This service is provided by <strong>CoinGecko</strong>: <a href=\"https://www.coingecko.com/en/terms\">Terms of service</a>, <a href=\"https://www.coingecko.com/en/privacy\">privacy policy</a>."
+msgstr "Esta API obtém a cotação da criptomoeda para conversão, necessária para definir o valor da transação.\nEla envia a moeda da doação e a criptomoeda usada na doação. Este serviço é fornecido pela <strong>CoinGecko</strong>: <a href=\"https://www.coingecko.com/en/terms\">Termos de serviço</a>, <a href=\"https://www.coingecko.com/en/privacy\">política de privacidade</a>."
+
+#. Found in description paragraph.
+msgid "This plugin connects to an API to obtain the cryptocurrency blockchain transactions, it's needed for transaction validation and confirmation after payment.\nIt sends the user cryptocurrency public wallet address every time a donation is being processed to check for all transactions received. This service is provided by <strong>BlockCypher</strong>: <a href=\"https://www.blockcypher.com/terms-of-service.html\">Terms of service</a>, <a href=\"https://www.blockcypher.com/privacy-policy.html\">privacy policy</a>."
+msgstr "Esta API obtém as transações da blockchain da criptomoeda, necessária para validação e confirmação da transação após o pagamento.\nEla envia o endereço público da carteira de criptomoeda do usuário sempre que uma doação está sendo processada para verificar todas as transações recebidas. Este serviço é fornecido pela <strong>BlockCypher</strong>: <a href=\"https://www.blockcypher.com/terms-of-service.html\">Termos de serviço</a>, <a href=\"https://www.blockcypher.com/privacy-policy.html\">política de privacidade</a>."
+
+#. Found in description list item.
+msgid "Click on Save changes."
+msgstr "Clique em Salvar alterações."
+
+#. Found in description header.
+msgid "External services"
+msgstr "Serviços externos"
+
+#. Found in changelog header.
+#, gp-priority: low
+msgid "4.1.0 - 11/12/2026"
+msgstr "4.1.0 - 11/12/2026"
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "New: automatic cryptocurrency payment verification, one Action Scheduler action per donation: 15-minute dense window with backoff plus sparse visits at 1h, 3h and 24h before closing with a note on the donation history."
+msgstr "Novo: verificação automática de pagamentos em criptomoeda, uma ação do Action Scheduler por doação: janela densa de 15 minutos com backoff e visitas esparsas em 1h, 3h e 24h antes de encerrar com nota no histórico da doação."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "New: hourly blockchain query quota and per-donation attempt budget, so the API limit is not exceeded."
+msgstr "Novo: cota horária de consultas à blockchain e orçamento de tentativas por doação, para não exceder o limite da API."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "New: transaction hash dedup — one payment cannot complete two donations."
+msgstr "Novo: dedup por hash de transação — um mesmo pagamento não conclui duas doações."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Fix: the amount comparison used the human-readable amount against the API satoshi value and never matched."
+msgstr "Correção: a comparação de valores usava o valor legível contra o valor em satoshis da API e nunca casava."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Fix: the received amount summed total and fee instead of what the wallet actually received."
+msgstr "Correção: o valor recebido somava total e taxa em vez do que a carteira efetivamente recebeu."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Fix: the API HTTP error was swallowed and left the donation pending with no log."
+msgstr "Correção: o erro HTTP da API era engolido e deixava a doação pendente sem nenhum log."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Tweak: the REST verification route now requires the view_give_payments capability and a per-donation nonce, and reads the wallet and amount from the donation meta instead of the request."
+msgstr "Ajuste: a rota REST de verificação agora exige a permissão view_give_payments e um nonce por doação, e lê a carteira e o valor do meta da doação em vez da requisição."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Tweak: gateways unified — the free plugin handles Bitcoin and Ethereum and the PRO plugin now offers only Waves."
+msgstr "Ajuste: gateways unificados — o plugin gratuito responde por Bitcoin e Ethereum e o plugin PRO agora oferece apenas Waves."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Tweak: new \"Wallets\" tab and the \"General\" tab renamed to \"Error margin\"."
+msgstr "Ajuste: nova aba \"Carteiras\" e a aba \"Geral\" renomeada para \"Margem de erro\"."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Tweak: settings layout aligned with the Pix reference plugin, with a description below each field and the PRO tab integrated."
+msgstr "Ajuste: layout das configurações alinhado ao plugin de referência do Pix, com descrição abaixo de cada campo e a aba PRO integrada."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Tweak: removed the unused npm/eslint boilerplate from the repository (the plugin has no JavaScript build step and never used those packages), so the release package no longer ships a package.json and the outdated dependencies reported by Dependabot are gone."
+msgstr "Ajuste: removido o boilerplate npm/eslint não utilizado do repositório (o plugin não tem etapa de build de JavaScript e nunca usou esses pacotes), então o pacote de release não inclui mais um package.json e as dependências desatualizadas apontadas pelo Dependabot deixaram de existir."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Tweak: readme rewritten, with the external services, libraries and configuration documented."
+msgstr "Ajuste: readme reescrito, com serviços externos, bibliotecas e configuração documentados."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Tweak: minimum required PHP raised to 8.1, aligned in the plugin header, the readme and the release workflows."
+msgstr "Ajuste: versão mínima de PHP elevada para 8.1, alinhada no cabeçalho do plugin, no readme e nos workflows de release."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Tweak: code standard cleanup and removal of the deprecated accesses flagged by the Plugin Check."
+msgstr "Ajuste: limpeza de padrão de código e remoção dos acessos obsoletos apontados pelo Plugin Check."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Fix: uninstall now removes only the plugin options and no longer breaks if GiveWP was already deleted."
+msgstr "Correção: a desinstalação agora remove apenas as opções do plugin e não quebra mais se o GiveWP já foi removido."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Fix: the REST verification route killed the JSON response (exit) when the request was missing parameters, and crashed when the donation was not found or the blockchain API was unavailable."
+msgstr "Correção: a rota REST de verificação matava a resposta JSON (exit) quando faltavam parâmetros e quebrava quando a doação não era encontrada ou a API da blockchain estava fora do ar."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Fix: the form template lookup had the WordPress table prefix hardcoded and crashed on sites that do not use the \"wp_\" prefix."
+msgstr "Correção: a busca do template do formulário tinha o prefixo de tabela do WordPress fixo e quebrava em sites que não usam o prefixo \"wp_\"."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Fix: the donation details block rendered empty because load_template() does not expose its third argument to the template."
+msgstr "Correção: o bloco de detalhes da doação renderizava vazio porque load_template() não expõe seu terceiro argumento para o template."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Fix: the admin class received the version in the wrong constructor argument."
+msgstr "Correção: a classe de admin recebia a versão no argumento errado do construtor."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Fix: the version constant check used a name that does not exist, which served every asset with the fixed version 1.0.0 (broken cache busting after updates)."
+msgstr "Correção: a verificação da constante de versão usava um nome que não existe, o que servia todos os assets com a versão fixa 1.0.0 (cache quebrado após atualizações)."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Fix: the Ethereum gateway queried the Bitcoin chain, so ETH donations were never confirmed automatically."
+msgstr "Correção: o gateway Ethereum consultava a cadeia do Bitcoin, então doações em ETH nunca eram confirmadas automaticamente."
+
+#. Found in changelog header.
+#, gp-priority: low
+msgid "3.0.0 - 10/10/23"
+msgstr "3.0.0 - 10/10/23"
+
+#. Found in changelog header.
+#, gp-priority: low
+msgid "4.0.0 - 16/09/2024"
+msgstr "4.0.0 - 16/09/2024"
+
+#. Found in changelog header.
+#, gp-priority: low
+msgid "4.0.1 - 03/02/2025"
+msgstr "4.0.1 - 03/02/2025"
+
+#. Found in changelog header.
+#, gp-priority: low
+msgid "4.0.2 - 11/02/2025"
+msgstr "4.0.2 - 11/02/2025"
+
+#. Found in changelog header.
+#, gp-priority: low
+msgid "4.0.3 - 12/03/2026"
+msgstr "4.0.3 - 12/03/2026"
+
+#. Found in changelog header.
+#, gp-priority: low
+msgid "4.0.4 - 18/11/2026"
+msgstr "4.0.4 - 18/11/2026"
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Addition of new icons and banners."
+msgstr "Adição de novos ícones e banners."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Plugin release."
+msgstr "Lançamento do plugin."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Updated donation metadata."
+msgstr "Metadados de doação atualizados."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Minor display adjustments."
+msgstr "Pequenos ajustes de exibição."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Added option to activate and register Waves wallet."
+msgstr "Adicionada opção para ativar e registrar carteira Waves."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Fixed license verification script bug."
+msgstr "Corrigido bug do script de verificação de licença."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Changed endpoint for automatic updates."
+msgstr "Alterado endpoint para atualizações automáticas."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Code cleaning and optimization."
+msgstr "Limpeza e otimização de código."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Added attribute sanitization."
+msgstr "Adicionada sanitização de atributos."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Refactored donation metadata."
+msgstr "Metadados de doação refatorados."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Added compatibility with native Bitcoin donations from GiveWP."
+msgstr "Adicionada compatibilidade com doações nativas em Bitcoin do GiveWP."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Corrected multi-currency compatibility."
+msgstr "Corrigida compatibilidade multimoedas."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Implemented translation for English and Portuguese."
+msgstr "Implementada tradução para inglês e português."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Improved plugin activation function."
+msgstr "Melhorada função de ativação do plugin."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Fixed bug of unimported files."
+msgstr "Corrigido bug de arquivos não importados."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Fixed decimal handling with PagHiper."
+msgstr "Corrigido tratamento de decimais com PagHiper."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Fixed decimal handling."
+msgstr "Corrigido tratamento de decimais."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Fixed missing translation."
+msgstr "Corrigida tradução ausente."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Fixed bug that causing multiple API requests."
+msgstr "Corrigido bug que causava múltiplas requisições à API."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Added configuration for margin of error, used in payments verification."
+msgstr "Adicionada configuração de margem de erro, usada na verificação de pagamentos."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Integration for new GiveWP v3.0.0 form."
+msgstr "Integração para o novo formulário do GiveWP v3.0.0."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Complete refactoring for best practices."
+msgstr "Refatoração completa para melhores práticas."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Implementação de caching de consultas para otimizar o tempo e reduzir o número de requisições à API."
+msgstr "Implementação de caching de consultas para otimizar o tempo e reduzir o número de requisições à API."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Otimização e limpeza geral do código para melhor desempenho e manutenção."
+msgstr "Otimização e limpeza geral do código para melhor desempenho e manutenção."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Correção na geração do QrCode."
+msgstr "Correção na geração do QrCode."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Compatibilidade com o Give 3.0."
+msgstr "Compatibilidade com o Give 3.0."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Implementação de boilerplate para padronização e melhores práticas no desenvolvimento."
+msgstr "Implementação de boilerplate para padronização e melhores práticas no desenvolvimento."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Refatoração completa do plugin com uso de boilerplate."
+msgstr "Refatoração completa do plugin com uso de boilerplate."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Updated slug to lkngc-cryptocurrency-for-givewp."
+msgstr "Slug atualizado para lkngc-cryptocurrency-for-givewp."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Fixed script errors;"
+msgstr "Corrigidos erros de script;"
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "WordPress guidelines update"
+msgstr "Atualização das diretrizes do WordPress"

@@ -53,6 +53,10 @@ tests_add_filter(
         // carregamento (inclusive na construção das classes).
         require_once $lkngc_plugin_dir . '/tests/stubs/give-stubs.php';
 
+        // Action Scheduler: vem embarcado no Give, mas o Give esta stubado nos
+        // testes. Sem isso nao haveria como provar o agendamento.
+        require_once $lkngc_plugin_dir . '/tests/stubs/action-scheduler-stubs.php';
+
         // O bootstrap do plugin faz `require_once 'vendor/autoload.php'`
         // (caminho relativo), então o CWD precisa ser a raiz do plugin.
         $lkngc_previous_cwd = getcwd();

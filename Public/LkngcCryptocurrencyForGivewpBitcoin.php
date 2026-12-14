@@ -14,6 +14,7 @@ use Give\Framework\PaymentGateways\Exceptions\PaymentGatewayException;
 use Give\Framework\PaymentGateways\PaymentGateway;
 use Give_DB_Form_Meta;
 use Lkngc\CryptocurrencyForGivewp\Includes\LkngcCryptocurrencyForGivewpHelper;
+use Lkngc\CryptocurrencyForGivewp\Includes\CryptoVerifier;
 
 /**
  * @inheritDoc
@@ -174,6 +175,7 @@ final class LkngcCryptocurrencyForGivewpBitcoin extends PaymentGateway {
             if (0 === $qtdTransacoes) {
                 // Transação não reconhecida
                 $this->savePaymentMeta($donation->id, $statusPendente, '0', $totalCryptoDec);
+                CryptoVerifier::schedule($donation->id);
                 return new PaymentPending();
             }
 
@@ -198,6 +200,7 @@ final class LkngcCryptocurrencyForGivewpBitcoin extends PaymentGateway {
             $this->savePaymentMeta($donation->id, $statusPendente, '0', $totalCryptoDec);
             $donation->status = DonationStatus::PENDING();
             $donation->save();
+            CryptoVerifier::schedule($donation->id);
             return new PaymentPending();
         } catch (Exception $e) {
             $errorMessage = $e->getMessage();

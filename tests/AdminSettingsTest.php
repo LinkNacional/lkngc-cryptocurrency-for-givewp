@@ -53,6 +53,7 @@ final class AdminSettingsTest extends TestCase {
 
         $this->assertSame(
             array(
+                'lkngc-crypto-menu',
                 'lkn_give_cryptocurrency',
                 'lkn_give_cryptocurrency_bitcoin_wallet',
                 'lkn_give_cryptocurrency_ethereum_wallet',
@@ -65,7 +66,8 @@ final class AdminSettingsTest extends TestCase {
             $this->setting_ids( $settings )
         );
 
-        $this->assertSame( 'title', $settings[0]['type'] );
+        $this->assertSame( 'checkbox', $settings[0]['type'] );
+        $this->assertSame( 'title', $settings[1]['type'] );
         $this->assertSame( 'sectionend', $settings[ count( $settings ) - 1 ]['type'] );
     }
 
@@ -132,15 +134,47 @@ final class AdminSettingsTest extends TestCase {
         );
     }
 
-    public function test_enqueue_scripts_localiza_o_token_da_rota(): void {
+    /**
+     * O nonce precisa ser atrelado a UMA doacao. Antes era um hash da hora do
+     * relogio, valido para o site inteiro — servia para fechar doacao alheia.
+     */
+    public function test_enqueue_scripts_localiza_nonce_da_doacao_em_tela(): void {
+        $_GET['page'] = 'give-payment-history';
+        $_GET['view'] = 'view-payment-details';
+        $_GET['id']   = '4321';
+
+        $this->admin()->enqueue_scripts();
+
+        $data = wp_scripts()->get_data( self::SECTION, 'data' );
+
+        unset( $_GET['page'], $_GET['view'], $_GET['id'] );
+
+        $this->assertIsString( $data );
+        $this->assertStringContainsString( 'lknCryptoGlobal', $data );
+        $this->assertStringContainsString(
+            wp_create_nonce( 'lkngc_verify_donation_4321' ),
+            $data,
+            'O nonce localizado precisa ser o da doacao aberta na tela.'
+        );
+        $this->assertStringNotContainsString(
+            wp_hash( gmdate( 'dmYH' ) . 'notification' ),
+            $data,
+            'O token por hora nao pode mais ser exposto.'
+        );
+        $this->assertStringContainsString( 'msg_error', $data );
+    }
+
+    /**
+     * Fora da tela de doacao nao existe doacao: o nonce fica vazio, e o botao
+     * nem aparece.
+     */
+    public function test_enqueue_scripts_sem_doacao_nao_localiza_nonce(): void {
         $this->admin()->enqueue_scripts();
 
         $data = wp_scripts()->get_data( self::SECTION, 'data' );
 
         $this->assertIsString( $data );
-        $this->assertStringContainsString( 'lknCryptoGlobal', $data );
-        $this->assertStringContainsString( wp_hash( gmdate( 'dmYH' ) . 'notification' ), $data );
-        $this->assertStringContainsString( 'msg_error', $data );
+        $this->assertStringNotContainsString( 'lkngc_verify_donation_', $data );
     }
 
     public function test_give_inactive_notice_aponta_para_o_givewp(): void {

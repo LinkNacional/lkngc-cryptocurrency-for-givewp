@@ -26,7 +26,7 @@ final class EnvironmentTest extends TestCase {
 
     public function test_plugin_carregou(): void {
         $this->assertTrue( defined( 'LKNGC_GIVE_CRYPTOCURRENCY_FOR_GIVEWP_VERSION' ) );
-        $this->assertSame( '4.0.4', LKNGC_GIVE_CRYPTOCURRENCY_FOR_GIVEWP_VERSION );
+        $this->assertSame( '4.1.0', LKNGC_GIVE_CRYPTOCURRENCY_FOR_GIVEWP_VERSION );
         $this->assertTrue( function_exists( 'lkngc_cryptocurrency_for_givewp_run' ) );
         $this->assertTrue( class_exists( 'Lkngc\\CryptocurrencyForGivewp\\Includes\\LkngcCryptocurrencyForGivewp' ) );
     }
