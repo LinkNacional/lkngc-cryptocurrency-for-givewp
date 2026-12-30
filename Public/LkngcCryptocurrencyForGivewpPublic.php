@@ -7,7 +7,7 @@ use Lkngc\CryptocurrencyForGivewp\Includes\LkngcCryptocurrencyForGivewpHelper;
 /**
  * The public-facing functionality of the plugin.
  *
- * @link       https://www.linknacional.com.br/
+ * @link       https://www.linknacional.com/
  * @since      3.0.0
  *
  * @package    Lkn_Give_Cryptocurrency

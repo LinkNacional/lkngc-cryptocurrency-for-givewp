@@ -8,7 +8,7 @@ if ( ! defined( 'ABSPATH' ) ) {
  *
  * This file is used to markup the Donation Details in admin area of the plugin.
  *
- * @link       https://www.linknacional.com.br/wordpress/plugins/
+ * @link       https://www.linknacional.com/wordpress/plugins/
  * @since      1.0.0
  *
  */

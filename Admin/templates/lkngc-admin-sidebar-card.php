@@ -50,18 +50,18 @@ $lkngc_features = array(
         <div id="lkngcDivContent">
             <div id="lkngcDivLinks">
                 <div class="link-column">
-                    <a target="_blank" rel="noopener noreferrer" href="https://www.linknacional.com.br/wordpress/givewp/criptomoedas/?utm=plugin">
+                    <a target="_blank" rel="noopener noreferrer" href="https://www.linknacional.com/wordpress/givewp/criptomoedas/?utm=plugin">
                         <b class="bullet">•</b> <?php esc_html_e('Documentação', 'lkngc-cryptocurrency-for-givewp'); ?>
                     </a>
-                    <a target="_blank" rel="noopener noreferrer" href="https://www.linknacional.com.br/wordpress/">
+                    <a target="_blank" rel="noopener noreferrer" href="https://www.linknacional.com/wordpress/">
                         <b class="bullet">•</b> <?php esc_html_e('Hosting', 'lkngc-cryptocurrency-for-givewp'); ?>
                     </a>
                 </div>
                 <div class="link-column">
-                    <a target="_blank" rel="noopener noreferrer" href="https://www.linknacional.com.br/wordpress/plugins/">
+                    <a target="_blank" rel="noopener noreferrer" href="https://www.linknacional.com/wordpress/plugins/">
                         <b class="bullet">•</b> <?php esc_html_e('WP Plugin', 'lkngc-cryptocurrency-for-givewp'); ?>
                     </a>
-                    <a target="_blank" rel="noopener noreferrer" href="https://www.linknacional.com.br/wordpress/suporte/">
+                    <a target="_blank" rel="noopener noreferrer" href="https://www.linknacional.com/wordpress/suporte/">
                         <b class="bullet">•</b> <?php esc_html_e('Suporte WP', 'lkngc-cryptocurrency-for-givewp'); ?>
                     </a>
                 </div>
@@ -80,7 +80,7 @@ $lkngc_features = array(
                     </a>
                 </div>
                 <div class="lkngcContactLinks">
-                    <a href="https://www.linknacional.com.br/assets/whatsapp-grupo-wordpress" target="_blank" rel="noopener noreferrer" class="contact-link">
+                    <a href="https://www.linknacional.com/assets/whatsapp-grupo-wordpress" target="_blank" rel="noopener noreferrer" class="contact-link">
                         <img src="<?php echo esc_url($lkngc_img . 'whatsapp-icon.svg'); ?>" alt="WhatsApp" class="contact-icon">
                     </a>
                     <a href="https://t.me/wpprobr" target="_blank" rel="noopener noreferrer" class="contact-link">
@@ -112,8 +112,8 @@ $lkngc_features = array(
                 <?php esc_html_e('Leve suas doações para o próximo nível com soluções completas. Aceite PagSeguro, Mercado Pago, Criptomoedas e PIX. Ofereça suporte a multimoedas e muito mais, tudo integrado diretamente ao seu WordPress!', 'lkngc-cryptocurrency-for-givewp'); ?>
             </p>
             <div class="lkngc-promo-buttons">
-                <a class="lkngc-promo-button install" href="https://www.linknacional.com.br/wordpress/" target="_blank" rel="noopener noreferrer"><?php esc_html_e('Suporte', 'lkngc-cryptocurrency-for-givewp'); ?></a>
-                <a class="lkngc-promo-button learn-more" href="https://www.linknacional.com.br/wordpress/givewp/" target="_blank" rel="noopener noreferrer"><?php esc_html_e('Saiba mais', 'lkngc-cryptocurrency-for-givewp'); ?></a>
+                <a class="lkngc-promo-button install" href="https://www.linknacional.com/wordpress/" target="_blank" rel="noopener noreferrer"><?php esc_html_e('Suporte', 'lkngc-cryptocurrency-for-givewp'); ?></a>
+                <a class="lkngc-promo-button learn-more" href="https://www.linknacional.com/wordpress/givewp/" target="_blank" rel="noopener noreferrer"><?php esc_html_e('Saiba mais', 'lkngc-cryptocurrency-for-givewp'); ?></a>
             </div>
         </div>
     </div>

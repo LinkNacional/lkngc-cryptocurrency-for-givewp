@@ -21,7 +21,7 @@ msgstr ""
 
 #. Plugin URI of the plugin
 #: lkngc-cryptocurrency-for-givewp.php:17
-msgid "https://www.linknacional.com.br/wordpress/givewp/criptomoedas/"
+msgid "https://www.linknacional.com/wordpress/givewp/criptomoedas/"
 msgstr ""
 
 #. Description of the plugin
@@ -36,7 +36,7 @@ msgstr ""
 
 #. Author URI of the plugin
 #: lkngc-cryptocurrency-for-givewp.php:21
-msgid "https://www.linknacional.com.br/"
+msgid "https://www.linknacional.com/"
 msgstr ""
 
 #: Admin/LkngcCryptocurrencyForGivewpAdmin.php:87

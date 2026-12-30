@@ -8,17 +8,17 @@
  * registers the activation and deactivation functions, and defines a function
  * that starts the plugin.
  *
- * @link              https://www.linknacional.com.br/
+ * @link              https://www.linknacional.com/
  * @since             1.0.0
  * @package           Lkngc_Give_Cryptocurrency
  *
  * @wordpress-plugin
  * Plugin Name:       Cryptocurrency Payment for GiveWP
- * Plugin URI:        https://www.linknacional.com.br/wordpress/givewp/criptomoedas/
+ * Plugin URI:        https://www.linknacional.com/wordpress/givewp/criptomoedas/
  * Description:       Payment via Cryptocurrencies.
  * Version:           4.1.0
  * Author:            Link Nacional
- * Author URI:        https://www.linknacional.com.br/
+ * Author URI:        https://www.linknacional.com/
  * Requires PHP:      8.1
  * Requires Plugins: give
  * License:           GPL-3.0+

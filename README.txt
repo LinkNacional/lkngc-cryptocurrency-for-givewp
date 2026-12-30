@@ -1,7 +1,7 @@
 === Cryptocurrency Payment for GiveWP ===
 
 Contributors: linknacional  
-Donate link: https://www.linknacional.com.br/wordpress/plugins/  
+Donate link: https://www.linknacional.com/wordpress/plugins/  
 Tags: givewp, donation, cryptocurrency, bitcoin, ethereum  
 Requires at least: 5.7  
 Tested up to: 7.1  
@@ -14,19 +14,19 @@ Accept Bitcoin and Ethereum donations with QR Code and automatic blockchain conf
 
 == Turn Your GiveWP Donations into Cryptocurrency ==
 
-[WordPress](https://www.linknacional.com.br/wordpress/) integration [Cryptocurrency Payment for GiveWP](https://www.linknacional.com.br/wordpress/givewp/criptomoedas/) adds Bitcoin and Ethereum as native payment gateways to [GiveWP](https://www.linknacional.com.br/wordpress/givewp/). The donor picks the cryptocurrency, gets a QR Code with the exact amount, pays from any wallet and the donation is confirmed by reading the blockchain — the money goes straight to your wallet, with no intermediary and no chargeback.
+[WordPress](https://www.linknacional.com/wordpress/) integration [Cryptocurrency Payment for GiveWP](https://www.linknacional.com/wordpress/givewp/criptomoedas/) adds Bitcoin and Ethereum as native payment gateways to [GiveWP](https://www.linknacional.com/wordpress/givewp/). The donor picks the cryptocurrency, gets a QR Code with the exact amount, pays from any wallet and the donation is confirmed by reading the blockchain — the money goes straight to your wallet, with no intermediary and no chargeback.
 
-The plugin keeps the donation flow inside your [GiveWP](https://www.linknacional.com.br/wordpress/givewp/) forms (classic and legacy templates), converts the donation amount using the current exchange rate and checks every received transaction against the expected amount and destination wallet.
+The plugin keeps the donation flow inside your [GiveWP](https://www.linknacional.com/wordpress/givewp/) forms (classic and legacy templates), converts the donation amount using the current exchange rate and checks every received transaction against the expected amount and destination wallet.
 
 == Why Choose Cryptocurrency Payment for GiveWP? ==
 
 - **No intermediary:** donations go directly to the Bitcoin or Ethereum wallet you configure.
-- **Native to [GiveWP](https://www.linknacional.com.br/wordpress/givewp/):** two new gateways appear in [GiveWP](https://www.linknacional.com.br/wordpress/givewp/) → Settings → Payment Gateways, ready to be enabled per form.
+- **Native to [GiveWP](https://www.linknacional.com/wordpress/givewp/):** two new gateways appear in [GiveWP](https://www.linknacional.com/wordpress/givewp/) → Settings → Payment Gateways, ready to be enabled per form.
 - **Automatic confirmation:** the plugin queries the blockchain and completes the donation when a matching transaction arrives.
 - **Exchange rate on the fly:** the donation amount is converted to the cryptocurrency at the moment of payment.
 - **Error margin:** tolerate small differences between the amount sent and the amount expected (network and exchange variations).
 - **Transparent for the donor:** QR Code, copy-to-clipboard wallet address and a countdown timer on the payment screen.
-- **Works with [WordPress](https://www.linknacional.com.br/wordpress/) and [GiveWP](https://www.linknacional.com.br/wordpress/givewp/) blocks:** the gateway ships its own scripts for the [GiveWP](https://www.linknacional.com.br/wordpress/givewp/) 3.x (Visual Form Builder) donation form.
+- **Works with [WordPress](https://www.linknacional.com/wordpress/) and [GiveWP](https://www.linknacional.com/wordpress/givewp/) blocks:** the gateway ships its own scripts for the [GiveWP](https://www.linknacional.com/wordpress/givewp/) 3.x (Visual Form Builder) donation form.
 
 == Features at a Glance ==
 
@@ -35,14 +35,14 @@ The plugin keeps the donation flow inside your [GiveWP](https://www.linknacional
 - Amount converted to BTC/ETH with 8 and 18 decimals respectively.
 - Transaction verification against destination wallet, amount and fees.
 - Configurable error margin (percentage) for the amount comparison.
-- Donation details block in the [GiveWP](https://www.linknacional.com.br/wordpress/givewp/) donation screen, with a "Consult Transaction" button to re-check the blockchain.
-- Debug log integrated with the [GiveWP](https://www.linknacional.com.br/wordpress/givewp/) logs.
-- Multi-currency: the exchange rate follows the currency configured in [GiveWP](https://www.linknacional.com.br/wordpress/givewp/).
+- Donation details block in the [GiveWP](https://www.linknacional.com/wordpress/givewp/) donation screen, with a "Consult Transaction" button to re-check the blockchain.
+- Debug log integrated with the [GiveWP](https://www.linknacional.com/wordpress/givewp/) logs.
+- Multi-currency: the exchange rate follows the currency configured in [GiveWP](https://www.linknacional.com/wordpress/givewp/).
 
 ** Recommended Plugins **
-* [Rede Itaú for WooCommerce](https://wordpress.org/plugins/integration-rede-for-woocommerce/) - Accept PIX, credit and debit cards in your [WooCommerce](https://www.linknacional.com.br/wordpress/woocommerce/) store.
-* [Shipping Calculator for Brazil](https://wordpress.org/plugins/woo-better-shipping-calculator-for-brazil/) - Provide accurate freight calculation for Brazilian addresses directly in your [WooCommerce](https://www.linknacional.com.br/wordpress/woocommerce/) checkout.
-* [Link Invoice Payment for WooCommerce](https://wordpress.org/plugins/invoice-payment-for-woocommerce/) - Integrate custom payment methods and offer invoice-based payments in your [WooCommerce](https://www.linknacional.com.br/wordpress/woocommerce/) store.
+* [Rede Itaú for WooCommerce](https://wordpress.org/plugins/integration-rede-for-woocommerce/) - Accept PIX, credit and debit cards in your [WooCommerce](https://www.linknacional.com/wordpress/woocommerce/) store.
+* [Shipping Calculator for Brazil](https://wordpress.org/plugins/woo-better-shipping-calculator-for-brazil/) - Provide accurate freight calculation for Brazilian addresses directly in your [WooCommerce](https://www.linknacional.com/wordpress/woocommerce/) checkout.
+* [Link Invoice Payment for WooCommerce](https://wordpress.org/plugins/invoice-payment-for-woocommerce/) - Integrate custom payment methods and offer invoice-based payments in your [WooCommerce](https://www.linknacional.com/wordpress/woocommerce/) store.
 
 == Installation ==
 
@@ -50,12 +50,12 @@ The plugin keeps the donation flow inside your [GiveWP](https://www.linknacional
 1. Navigate to Plugins → Add New.
 2. Click Upload Plugin and select the `lkngc-cryptocurrency-for-givewp.zip` file.
 3. Click Install Now and then Activate.
-4. Go to [GiveWP](https://www.linknacional.com.br/wordpress/givewp/) plugin → Settings → Payment Gateways to configure the plugin.
+4. Go to [GiveWP](https://www.linknacional.com/wordpress/givewp/) plugin → Settings → Payment Gateways to configure the plugin.
 
 ### 2. Manual Installation via FTP
 1. Extract the plugin ZIP file.
 2. Upload the extracted folder to `wp-content/plugins/`.
-3. Activate the plugin in the [WordPress](https://www.linknacional.com.br/wordpress/) admin dashboard under Plugins.
+3. Activate the plugin in the [WordPress](https://www.linknacional.com/wordpress/) admin dashboard under Plugins.
 
 ### 3. WP-CLI Installation
 1. Upload the plugin folder to `wp-content/plugins/`.
@@ -66,11 +66,11 @@ The plugin keeps the donation flow inside your [GiveWP](https://www.linknacional
 
 == Configuration ==
 
-1. In the [WordPress](https://www.linknacional.com.br/wordpress/) sidebar, go to the [GiveWP](https://www.linknacional.com.br/wordpress/givewp/) settings menu.
+1. In the [WordPress](https://www.linknacional.com/wordpress/) sidebar, go to the [GiveWP](https://www.linknacional.com/wordpress/givewp/) settings menu.
 2. Select Payment Gateways and open the **CriptoCurrencies** section.
 3. Enter the **Bitcoin wallet** and the **Ethereum wallet** that will receive the donations.
 4. Optionally enable the **Error margin** and set a percentage (for example, `2` for 2%) to accept small differences between the expected and the received amount.
-5. Optionally enable the **Debug Mode** (logs in [GiveWP](https://www.linknacional.com.br/wordpress/givewp/) → Tools → Logs) and the **Advanced Debug Mode** (console messages on the front end).
+5. Optionally enable the **Debug Mode** (logs in [GiveWP](https://www.linknacional.com/wordpress/givewp/) → Tools → Logs) and the **Advanced Debug Mode** (console messages on the front end).
 6. Click on Save changes.
 7. Still in Payment Gateways, open the **Gateways** tab.
 8. In the **Enabled Gateways** table, enable **Crypto Bitcoin** and/or **Crypto Ethereum**.
@@ -97,10 +97,10 @@ Q: What is the license of the plugin?
 A: This plugin is released under the GPLv3 license.
 
 Q: What do I need to use this plugin?  
-A: You need [GiveWP](https://www.linknacional.com.br/wordpress/givewp/) version 2.3.0 or later installed and active, and a Bitcoin and/or Ethereum wallet to receive the donations.
+A: You need [GiveWP](https://www.linknacional.com/wordpress/givewp/) version 2.3.0 or later installed and active, and a Bitcoin and/or Ethereum wallet to receive the donations.
 
 Q: What PHP version do I need?  
-A: PHP 8.1 or later. The minimum is declared in the plugin header, so [WordPress](https://www.linknacional.com.br/wordpress/) blocks the activation on older versions instead of failing at runtime.
+A: PHP 8.1 or later. The minimum is declared in the plugin header, so [WordPress](https://www.linknacional.com/wordpress/) blocks the activation on older versions instead of failing at runtime.
 
 Q: Which cryptocurrencies are supported?  
 A: Bitcoin (BTC) and Ethereum (ETH), each one as a separate gateway that can be enabled per form.
@@ -115,16 +115,16 @@ Q: Do I need an account on a payment gateway?
 A: No. There is no intermediary: the donation goes directly to your wallet. The plugin only reads public blockchain data and the cryptocurrency price.
 
 Q: The donation stayed pending — what now?  
-A: Open the donation in [GiveWP](https://www.linknacional.com.br/wordpress/givewp/) and use the **Consult Transaction** button in the donation details block to verify the blockchain again, after the transaction is confirmed by the network.
+A: Open the donation in [GiveWP](https://www.linknacional.com/wordpress/givewp/) and use the **Consult Transaction** button in the donation details block to verify the blockchain again, after the transaction is confirmed by the network.
 
-Q: Does it work with the new [GiveWP](https://www.linknacional.com.br/wordpress/givewp/) donation form (Visual Form Builder)?  
-A: Yes. Both gateways are registered for the [GiveWP](https://www.linknacional.com.br/wordpress/givewp/) 3.x form, and the QR Code and the amount are rendered by the plugin scripts.
+Q: Does it work with the new [GiveWP](https://www.linknacional.com/wordpress/givewp/) donation form (Visual Form Builder)?  
+A: Yes. Both gateways are registered for the [GiveWP](https://www.linknacional.com/wordpress/givewp/) 3.x form, and the QR Code and the amount are rendered by the plugin scripts.
 
 Q: Does it work with the classic (legacy) form template?  
 A: Yes. In forms using the classic template the gateway renders its own markup with the QR Code, the wallet address and the confirmation buttons.
 
-Q: Is the plugin compatible with the latest [WordPress](https://www.linknacional.com.br/wordpress/) version?  
-A: Yes — tested up to [WordPress](https://www.linknacional.com.br/wordpress/) 7.1.
+Q: Is the plugin compatible with the latest [WordPress](https://www.linknacional.com/wordpress/) version?  
+A: Yes — tested up to [WordPress](https://www.linknacional.com/wordpress/) 7.1.
 
 == Changelog ==
 

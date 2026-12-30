@@ -1,10 +1,10 @@
 # Documentação em Português: Pagamento por Criptomoedas para GiveWP
 
-O [Pagamento por Criptomoedas para GiveWP](https://www.linknacional.com.br/wordpress/givewp/criptomoedas/) é um plugin que estende as funcionalidades presentes no plugin GiveWP, adicionando o módulo de pagamento por criptomoedas, que inclui pagamentos via Bitcoin e Ethereum.
+O [Pagamento por Criptomoedas para GiveWP](https://www.linknacional.com/wordpress/givewp/criptomoedas/) é um plugin que estende as funcionalidades presentes no plugin GiveWP, adicionando o módulo de pagamento por criptomoedas, que inclui pagamentos via Bitcoin e Ethereum.
 
 ## Dependencias
 
-O plugin [Pagamento por Criptomoedas para GiveWP](https://www.linknacional.com.br/wordpress/givewp/criptomoedas/) é dependente da ativação do [plugin GiveWP](https://wordpress.org/plugins/give/), por favor, tenha certeza de que ele esteja instalado e apropriadamente configurado antes de iniciar a ativação do Pagamento por Criptomoedas para GiveWP.
+O plugin [Pagamento por Criptomoedas para GiveWP](https://www.linknacional.com/wordpress/givewp/criptomoedas/) é dependente da ativação do [plugin GiveWP](https://wordpress.org/plugins/give/), por favor, tenha certeza de que ele esteja instalado e apropriadamente configurado antes de iniciar a ativação do Pagamento por Criptomoedas para GiveWP.
 
 ## Instalação
 
@@ -72,11 +72,11 @@ Acesse a [Coinbase](https://www.coinbase.com/converter/btc/brl).
 
 # Documentation in English: Cryptocurrency Payment for GiveWP
 
-The [Cryptocurrency Payment for GiveWP](https://www.linknacional.com.br/wordpress/givewp/criptomoedas/) is a plugin that extends the functionalities present in the GiveWP plugin, adding the cryptocurrency payment module, which includes payment via Bitcoin and Ethereum.
+The [Cryptocurrency Payment for GiveWP](https://www.linknacional.com/wordpress/givewp/criptomoedas/) is a plugin that extends the functionalities present in the GiveWP plugin, adding the cryptocurrency payment module, which includes payment via Bitcoin and Ethereum.
 
 ## Dependencies
 
-The [Cryptocurrency Payment for GiveWP](https://www.linknacional.com.br/wordpress/givewp/criptomoedas/) plugin, is dependent of the [plugin GiveWP](https://wordpress.org/plugins/give/) activation, please make sure it is installed and properly configured before beginning the activation of Cryptocurrency Payment for GiveWP.
+The [Cryptocurrency Payment for GiveWP](https://www.linknacional.com/wordpress/givewp/criptomoedas/) plugin, is dependent of the [plugin GiveWP](https://wordpress.org/plugins/give/) activation, please make sure it is installed and properly configured before beginning the activation of Cryptocurrency Payment for GiveWP.
 
 ## Installation
 

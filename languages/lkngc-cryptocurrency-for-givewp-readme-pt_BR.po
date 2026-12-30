@@ -26,16 +26,16 @@ msgid "This plugin bundles the following third-party library:"
 msgstr "Este plugin inclui a seguinte biblioteca de terceiros:"
 
 #. Found in description paragraph.
-msgid "** Recommended Plugins **\n* <a href=\"https://wordpress.org/plugins/integration-rede-for-woocommerce/\">Rede Itaú for WooCommerce</a> - Accept PIX, credit and debit cards in your <a href=\"https://www.linknacional.com.br/wordpress/woocommerce/\">WooCommerce</a> store.\n* <a href=\"https://wordpress.org/plugins/woo-better-shipping-calculator-for-brazil/\">Shipping Calculator for Brazil</a> - Provide accurate freight calculation for Brazilian addresses directly in your <a href=\"https://www.linknacional.com.br/wordpress/woocommerce/\">WooCommerce</a> checkout.\n* <a href=\"https://wordpress.org/plugins/invoice-payment-for-woocommerce/\">Link Invoice Payment for WooCommerce</a> - Integrate custom payment methods and offer invoice-based payments in your <a href=\"https://www.linknacional.com.br/wordpress/woocommerce/\">WooCommerce</a> store."
-msgstr "** Plugins recomendados **\n* <a href=\"https://wordpress.org/plugins/integration-rede-for-woocommerce/\">Rede Itaú for WooCommerce</a> - Aceite PIX, cartões de crédito e débito na sua loja <a href=\"https://www.linknacional.com.br/wordpress/woocommerce/\">WooCommerce</a>.\n* <a href=\"https://wordpress.org/plugins/woo-better-shipping-calculator-for-brazil/\">Shipping Calculator for Brazil</a> - Cálculo preciso de frete para endereços brasileiros direto no seu checkout <a href=\"https://www.linknacional.com.br/wordpress/woocommerce/\">WooCommerce</a>.\n* <a href=\"https://wordpress.org/plugins/invoice-payment-for-woocommerce/\">Link Invoice Payment for WooCommerce</a> - Integre formas de pagamento personalizadas e ofereça pagamentos por fatura na sua loja <a href=\"https://www.linknacional.com.br/wordpress/woocommerce/\">WooCommerce</a>."
+msgid "** Recommended Plugins **\n* <a href=\"https://wordpress.org/plugins/integration-rede-for-woocommerce/\">Rede Itaú for WooCommerce</a> - Accept PIX, credit and debit cards in your <a href=\"https://www.linknacional.com/wordpress/woocommerce/\">WooCommerce</a> store.\n* <a href=\"https://wordpress.org/plugins/woo-better-shipping-calculator-for-brazil/\">Shipping Calculator for Brazil</a> - Provide accurate freight calculation for Brazilian addresses directly in your <a href=\"https://www.linknacional.com/wordpress/woocommerce/\">WooCommerce</a> checkout.\n* <a href=\"https://wordpress.org/plugins/invoice-payment-for-woocommerce/\">Link Invoice Payment for WooCommerce</a> - Integrate custom payment methods and offer invoice-based payments in your <a href=\"https://www.linknacional.com/wordpress/woocommerce/\">WooCommerce</a> store."
+msgstr "** Plugins recomendados **\n* <a href=\"https://wordpress.org/plugins/integration-rede-for-woocommerce/\">Rede Itaú for WooCommerce</a> - Aceite PIX, cartões de crédito e débito na sua loja <a href=\"https://www.linknacional.com/wordpress/woocommerce/\">WooCommerce</a>.\n* <a href=\"https://wordpress.org/plugins/woo-better-shipping-calculator-for-brazil/\">Shipping Calculator for Brazil</a> - Cálculo preciso de frete para endereços brasileiros direto no seu checkout <a href=\"https://www.linknacional.com/wordpress/woocommerce/\">WooCommerce</a>.\n* <a href=\"https://wordpress.org/plugins/invoice-payment-for-woocommerce/\">Link Invoice Payment for WooCommerce</a> - Integre formas de pagamento personalizadas e ofereça pagamentos por fatura na sua loja <a href=\"https://www.linknacional.com/wordpress/woocommerce/\">WooCommerce</a>."
 
 #. Found in description paragraph.
-msgid "The plugin keeps the donation flow inside your <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> forms (classic and legacy templates), converts the donation amount using the current exchange rate and checks every received transaction against the expected amount and destination wallet."
-msgstr "O plugin mantém o fluxo de doação dentro dos seus formulários <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> (templates clássico e legado), converte o valor da doação usando a cotação atual e confere cada transação recebida contra o valor esperado e a carteira de destino."
+msgid "The plugin keeps the donation flow inside your <a href=\"https://www.linknacional.com/wordpress/givewp/\">GiveWP</a> forms (classic and legacy templates), converts the donation amount using the current exchange rate and checks every received transaction against the expected amount and destination wallet."
+msgstr "O plugin mantém o fluxo de doação dentro dos seus formulários <a href=\"https://www.linknacional.com/wordpress/givewp/\">GiveWP</a> (templates clássico e legado), converte o valor da doação usando a cotação atual e confere cada transação recebida contra o valor esperado e a carteira de destino."
 
 #. Found in description paragraph.
-msgid "<a href=\"https://www.linknacional.com.br/wordpress/\">WordPress</a> integration <a href=\"https://www.linknacional.com.br/wordpress/givewp/criptomoedas/\">Cryptocurrency Payment for GiveWP</a> adds Bitcoin and Ethereum as native payment gateways to <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a>. The donor picks the cryptocurrency, gets a QR Code with the exact amount, pays from any wallet and the donation is confirmed by reading the blockchain — the money goes straight to your wallet, with no intermediary and no chargeback."
-msgstr "<a href=\"https://www.linknacional.com.br/wordpress/\">WordPress</a> integração <a href=\"https://www.linknacional.com.br/wordpress/givewp/criptomoedas/\">Cryptocurrency Payment for GiveWP</a> adiciona Bitcoin e Ethereum como gateways de pagamento nativos ao <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a>. O doador escolhe a criptomoeda, recebe um QR Code com o valor exato, paga de qualquer carteira e a doação é confirmada pela leitura da blockchain — o dinheiro vai direto para a sua carteira, sem intermediário e sem chargeback."
+msgid "<a href=\"https://www.linknacional.com/wordpress/\">WordPress</a> integration <a href=\"https://www.linknacional.com/wordpress/givewp/criptomoedas/\">Cryptocurrency Payment for GiveWP</a> adds Bitcoin and Ethereum as native payment gateways to <a href=\"https://www.linknacional.com/wordpress/givewp/\">GiveWP</a>. The donor picks the cryptocurrency, gets a QR Code with the exact amount, pays from any wallet and the donation is confirmed by reading the blockchain — the money goes straight to your wallet, with no intermediary and no chargeback."
+msgstr "<a href=\"https://www.linknacional.com/wordpress/\">WordPress</a> integração <a href=\"https://www.linknacional.com/wordpress/givewp/criptomoedas/\">Cryptocurrency Payment for GiveWP</a> adiciona Bitcoin e Ethereum como gateways de pagamento nativos ao <a href=\"https://www.linknacional.com/wordpress/givewp/\">GiveWP</a>. O doador escolhe a criptomoeda, recebe um QR Code com o valor exato, paga de qualquer carteira e a doação é confirmada pela leitura da blockchain — o dinheiro vai direto para a sua carteira, sem intermediário e sem chargeback."
 
 #. Found in description list item.
 msgid "<strong>QR Code JS</strong> by davidshimjs: generates the payment QR Code on the front end, so the wallet address and the amount never leave the donor's browser to a third-party image service. Source: <a href=\"https://github.com/davidshimjs/qrcodejs\">davidshimjs/qrcodejs</a> (MIT license)."
@@ -58,8 +58,8 @@ msgid "Still in Payment Gateways, open the <strong>Gateways</strong> tab."
 msgstr "Ainda em Payment Gateways, abra a aba <strong>Gateways</strong>."
 
 #. Found in description list item.
-msgid "Optionally enable the <strong>Debug Mode</strong> (logs in <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> → Tools → Logs) and the <strong>Advanced Debug Mode</strong> (console messages on the front end)."
-msgstr "Opcionalmente habilite o <strong>Debug Mode</strong> (logs em <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> → Ferramentas → Logs) e o <strong>Advanced Debug Mode</strong> (mensagens no console do front end)."
+msgid "Optionally enable the <strong>Debug Mode</strong> (logs in <a href=\"https://www.linknacional.com/wordpress/givewp/\">GiveWP</a> → Tools → Logs) and the <strong>Advanced Debug Mode</strong> (console messages on the front end)."
+msgstr "Opcionalmente habilite o <strong>Debug Mode</strong> (logs em <a href=\"https://www.linknacional.com/wordpress/givewp/\">GiveWP</a> → Ferramentas → Logs) e o <strong>Advanced Debug Mode</strong> (mensagens no console do front end)."
 
 #. Found in description list item.
 msgid "Optionally enable the <strong>Error margin</strong> and set a percentage (for example, <code>2</code> for 2%) to accept small differences between the expected and the received amount."
@@ -74,20 +74,20 @@ msgid "Select Payment Gateways and open the <strong>CriptoCurrencies</strong> se
 msgstr "Selecione Payment Gateways e abra a seção <strong>CriptoCurrencies</strong>."
 
 #. Found in description list item.
-msgid "In the <a href=\"https://www.linknacional.com.br/wordpress/\">WordPress</a> sidebar, go to the <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> settings menu."
-msgstr "Na barra lateral do <a href=\"https://www.linknacional.com.br/wordpress/\">WordPress</a>, vá até o menu de configurações do <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a>."
+msgid "In the <a href=\"https://www.linknacional.com/wordpress/\">WordPress</a> sidebar, go to the <a href=\"https://www.linknacional.com/wordpress/givewp/\">GiveWP</a> settings menu."
+msgstr "Na barra lateral do <a href=\"https://www.linknacional.com/wordpress/\">WordPress</a>, vá até o menu de configurações do <a href=\"https://www.linknacional.com/wordpress/givewp/\">GiveWP</a>."
 
 #. Found in description list item.
-msgid "Multi-currency: the exchange rate follows the currency configured in <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a>."
-msgstr "Multimoedas: a cotação acompanha a moeda configurada no <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a>."
+msgid "Multi-currency: the exchange rate follows the currency configured in <a href=\"https://www.linknacional.com/wordpress/givewp/\">GiveWP</a>."
+msgstr "Multimoedas: a cotação acompanha a moeda configurada no <a href=\"https://www.linknacional.com/wordpress/givewp/\">GiveWP</a>."
 
 #. Found in description list item.
-msgid "Debug log integrated with the <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> logs."
-msgstr "Log de depuração integrado aos logs do <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a>."
+msgid "Debug log integrated with the <a href=\"https://www.linknacional.com/wordpress/givewp/\">GiveWP</a> logs."
+msgstr "Log de depuração integrado aos logs do <a href=\"https://www.linknacional.com/wordpress/givewp/\">GiveWP</a>."
 
 #. Found in description list item.
-msgid "Donation details block in the <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> donation screen, with a \"Consult Transaction\" button to re-check the blockchain."
-msgstr "Bloco de detalhes da doação na tela de doação do <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a>, com um botão \"Consultar transação\" para conferir a blockchain novamente."
+msgid "Donation details block in the <a href=\"https://www.linknacional.com/wordpress/givewp/\">GiveWP</a> donation screen, with a \"Consult Transaction\" button to re-check the blockchain."
+msgstr "Bloco de detalhes da doação na tela de doação do <a href=\"https://www.linknacional.com/wordpress/givewp/\">GiveWP</a>, com um botão \"Consultar transação\" para conferir a blockchain novamente."
 
 #. Found in description list item.
 msgid "Configurable error margin (percentage) for the amount comparison."
@@ -110,8 +110,8 @@ msgid "Bitcoin and Ethereum gateways, enabled separately."
 msgstr "Gateways Bitcoin e Ethereum, habilitados separadamente."
 
 #. Found in description list item.
-msgid "<strong>Works with <a href=\"https://www.linknacional.com.br/wordpress/\">WordPress</a> and <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> blocks:</strong> the gateway ships its own scripts for the <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> 3.x (Visual Form Builder) donation form."
-msgstr "<strong>Funciona com blocos do <a href=\"https://www.linknacional.com.br/wordpress/\">WordPress</a> e do <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a>:</strong> o gateway traz seus próprios scripts para o formulário de doação do <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> 3.x (Visual Form Builder)."
+msgid "<strong>Works with <a href=\"https://www.linknacional.com/wordpress/\">WordPress</a> and <a href=\"https://www.linknacional.com/wordpress/givewp/\">GiveWP</a> blocks:</strong> the gateway ships its own scripts for the <a href=\"https://www.linknacional.com/wordpress/givewp/\">GiveWP</a> 3.x (Visual Form Builder) donation form."
+msgstr "<strong>Funciona com blocos do <a href=\"https://www.linknacional.com/wordpress/\">WordPress</a> e do <a href=\"https://www.linknacional.com/wordpress/givewp/\">GiveWP</a>:</strong> o gateway traz seus próprios scripts para o formulário de doação do <a href=\"https://www.linknacional.com/wordpress/givewp/\">GiveWP</a> 3.x (Visual Form Builder)."
 
 #. Found in description list item.
 msgid "<strong>Transparent for the donor:</strong> QR Code, copy-to-clipboard wallet address and a countdown timer on the payment screen."
@@ -130,8 +130,8 @@ msgid "<strong>Automatic confirmation:</strong> the plugin queries the blockchai
 msgstr "<strong>Confirmação automática:</strong> o plugin consulta a blockchain e conclui a doação quando uma transação correspondente chega."
 
 #. Found in description list item.
-msgid "<strong>Native to <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a>:</strong> two new gateways appear in <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> → Settings → Payment Gateways, ready to be enabled per form."
-msgstr "<strong>Nativo no <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a>:</strong> dois novos gateways aparecem em <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> → Configurações → Gateways de Pagamento, prontos para serem habilitados por formulário."
+msgid "<strong>Native to <a href=\"https://www.linknacional.com/wordpress/givewp/\">GiveWP</a>:</strong> two new gateways appear in <a href=\"https://www.linknacional.com/wordpress/givewp/\">GiveWP</a> → Settings → Payment Gateways, ready to be enabled per form."
+msgstr "<strong>Nativo no <a href=\"https://www.linknacional.com/wordpress/givewp/\">GiveWP</a>:</strong> dois novos gateways aparecem em <a href=\"https://www.linknacional.com/wordpress/givewp/\">GiveWP</a> → Configurações → Gateways de Pagamento, prontos para serem habilitados por formulário."
 
 #. Found in description list item.
 msgid "<strong>No intermediary:</strong> donations go directly to the Bitcoin or Ethereum wallet you configure."
@@ -158,20 +158,20 @@ msgid "Turn Your GiveWP Donations into Cryptocurrency"
 msgstr "Transforme suas doações do GiveWP em criptomoedas"
 
 #. Found in faq paragraph.
-msgid "Q: Is the plugin compatible with the latest <a href=\"https://www.linknacional.com.br/wordpress/\">WordPress</a> version?<br>\nA: Yes — tested up to <a href=\"https://www.linknacional.com.br/wordpress/\">WordPress</a> 7.1."
-msgstr "P: O plugin é compatível com a versão mais recente do <a href=\"https://www.linknacional.com.br/wordpress/\">WordPress</a>?<br>\nR: Sim — testado até <a href=\"https://www.linknacional.com.br/wordpress/\">WordPress</a> 7.1."
+msgid "Q: Is the plugin compatible with the latest <a href=\"https://www.linknacional.com/wordpress/\">WordPress</a> version?<br>\nA: Yes — tested up to <a href=\"https://www.linknacional.com/wordpress/\">WordPress</a> 7.1."
+msgstr "P: O plugin é compatível com a versão mais recente do <a href=\"https://www.linknacional.com/wordpress/\">WordPress</a>?<br>\nR: Sim — testado até <a href=\"https://www.linknacional.com/wordpress/\">WordPress</a> 7.1."
 
 #. Found in faq paragraph.
 msgid "Q: Does it work with the classic (legacy) form template?<br>\nA: Yes. In forms using the classic template the gateway renders its own markup with the QR Code, the wallet address and the confirmation buttons."
 msgstr "P: Funciona com o template de formulário clássico (legado)?<br>\nR: Sim. Em formulários com o template clássico o gateway renderiza sua própria marcação com o QR Code, o endereço da carteira e os botões de confirmação."
 
 #. Found in faq paragraph.
-msgid "Q: Does it work with the new <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> donation form (Visual Form Builder)?<br>\nA: Yes. Both gateways are registered for the <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> 3.x form, and the QR Code and the amount are rendered by the plugin scripts."
-msgstr "P: Funciona com o novo formulário de doação do <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> (Visual Form Builder)?<br>\nR: Sim. Os dois gateways são registrados para o formulário do <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> 3.x, e o QR Code e o valor são renderizados pelos scripts do plugin."
+msgid "Q: Does it work with the new <a href=\"https://www.linknacional.com/wordpress/givewp/\">GiveWP</a> donation form (Visual Form Builder)?<br>\nA: Yes. Both gateways are registered for the <a href=\"https://www.linknacional.com/wordpress/givewp/\">GiveWP</a> 3.x form, and the QR Code and the amount are rendered by the plugin scripts."
+msgstr "P: Funciona com o novo formulário de doação do <a href=\"https://www.linknacional.com/wordpress/givewp/\">GiveWP</a> (Visual Form Builder)?<br>\nR: Sim. Os dois gateways são registrados para o formulário do <a href=\"https://www.linknacional.com/wordpress/givewp/\">GiveWP</a> 3.x, e o QR Code e o valor são renderizados pelos scripts do plugin."
 
 #. Found in faq paragraph.
-msgid "Q: The donation stayed pending — what now?<br>\nA: Open the donation in <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> and use the <strong>Consult Transaction</strong> button in the donation details block to verify the blockchain again, after the transaction is confirmed by the network."
-msgstr "P: A doação ficou pendente — e agora?<br>\nR: Abra a doação no <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> e use o botão <strong>Consultar transação</strong> no bloco de detalhes da doação para verificar a blockchain novamente, depois que a transação for confirmada pela rede."
+msgid "Q: The donation stayed pending — what now?<br>\nA: Open the donation in <a href=\"https://www.linknacional.com/wordpress/givewp/\">GiveWP</a> and use the <strong>Consult Transaction</strong> button in the donation details block to verify the blockchain again, after the transaction is confirmed by the network."
+msgstr "P: A doação ficou pendente — e agora?<br>\nR: Abra a doação no <a href=\"https://www.linknacional.com/wordpress/givewp/\">GiveWP</a> e use o botão <strong>Consultar transação</strong> no bloco de detalhes da doação para verificar a blockchain novamente, depois que a transação for confirmada pela rede."
 
 #. Found in faq paragraph.
 msgid "Q: Do I need an account on a payment gateway?<br>\nA: No. There is no intermediary: the donation goes directly to your wallet. The plugin only reads public blockchain data and the cryptocurrency price."
@@ -190,12 +190,12 @@ msgid "Q: Which cryptocurrencies are supported?<br>\nA: Bitcoin (BTC) and Ethere
 msgstr "P: Quais criptomoedas são suportadas?<br>\nR: Bitcoin (BTC) e Ethereum (ETH), cada uma como um gateway separado que pode ser habilitado por formulário."
 
 #. Found in faq paragraph.
-msgid "Q: What PHP version do I need?<br>\nA: PHP 8.1 or later. The minimum is declared in the plugin header, so <a href=\"https://www.linknacional.com.br/wordpress/\">WordPress</a> blocks the activation on older versions instead of failing at runtime."
-msgstr "P: Qual versão do PHP eu preciso?<br>\nR: PHP 8.1 ou posterior. O mínimo é declarado no cabeçalho do plugin, então o <a href=\"https://www.linknacional.com.br/wordpress/\">WordPress</a> bloqueia a ativação em versões mais antigas em vez de falhar em tempo de execução."
+msgid "Q: What PHP version do I need?<br>\nA: PHP 8.1 or later. The minimum is declared in the plugin header, so <a href=\"https://www.linknacional.com/wordpress/\">WordPress</a> blocks the activation on older versions instead of failing at runtime."
+msgstr "P: Qual versão do PHP eu preciso?<br>\nR: PHP 8.1 ou posterior. O mínimo é declarado no cabeçalho do plugin, então o <a href=\"https://www.linknacional.com/wordpress/\">WordPress</a> bloqueia a ativação em versões mais antigas em vez de falhar em tempo de execução."
 
 #. Found in faq paragraph.
-msgid "Q: What do I need to use this plugin?<br>\nA: You need <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> version 2.3.0 or later installed and active, and a Bitcoin and/or Ethereum wallet to receive the donations."
-msgstr "P: Do que preciso para usar este plugin?<br>\nR: Você precisa do <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> versão 2.3.0 ou posterior instalado e ativo, e uma carteira Bitcoin e/ou Ethereum para receber as doações."
+msgid "Q: What do I need to use this plugin?<br>\nA: You need <a href=\"https://www.linknacional.com/wordpress/givewp/\">GiveWP</a> version 2.3.0 or later installed and active, and a Bitcoin and/or Ethereum wallet to receive the donations."
+msgstr "P: Do que preciso para usar este plugin?<br>\nR: Você precisa do <a href=\"https://www.linknacional.com/wordpress/givewp/\">GiveWP</a> versão 2.3.0 ou posterior instalado e ativo, e uma carteira Bitcoin e/ou Ethereum para receber as doações."
 
 #. Found in faq paragraph.
 msgid "Q: What is the license of the plugin?<br>\nA: This plugin is released under the GPLv3 license."
@@ -210,8 +210,8 @@ msgid "Upload the plugin folder to <code>wp-content/plugins/</code>."
 msgstr "Envie a pasta do plugin para <code>wp-content/plugins/</code>."
 
 #. Found in installation list item.
-msgid "Activate the plugin in the <a href=\"https://www.linknacional.com.br/wordpress/\">WordPress</a> admin dashboard under Plugins."
-msgstr "Ative o plugin no painel administrativo do <a href=\"https://www.linknacional.com.br/wordpress/\">WordPress</a>, em Plugins."
+msgid "Activate the plugin in the <a href=\"https://www.linknacional.com/wordpress/\">WordPress</a> admin dashboard under Plugins."
+msgstr "Ative o plugin no painel administrativo do <a href=\"https://www.linknacional.com/wordpress/\">WordPress</a>, em Plugins."
 
 #. Found in installation list item.
 msgid "Upload the extracted folder to <code>wp-content/plugins/</code>."
@@ -222,8 +222,8 @@ msgid "Extract the plugin ZIP file."
 msgstr "Extraia o arquivo ZIP do plugin."
 
 #. Found in installation list item.
-msgid "Go to <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> plugin → Settings → Payment Gateways to configure the plugin."
-msgstr "Vá em <a href=\"https://www.linknacional.com.br/wordpress/givewp/\">GiveWP</a> → Configurações → Gateways de Pagamento para configurar o plugin."
+msgid "Go to <a href=\"https://www.linknacional.com/wordpress/givewp/\">GiveWP</a> plugin → Settings → Payment Gateways to configure the plugin."
+msgstr "Vá em <a href=\"https://www.linknacional.com/wordpress/givewp/\">GiveWP</a> → Configurações → Gateways de Pagamento para configurar o plugin."
 
 #. Found in installation list item.
 msgid "Click Install Now and then Activate."

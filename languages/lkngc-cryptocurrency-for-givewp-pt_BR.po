@@ -24,8 +24,8 @@ msgstr "Pagamento por Criptomoedas para GiveWP"
 
 #. Plugin URI of the plugin
 #: lkngc-cryptocurrency-for-givewp.php:17
-msgid "https://www.linknacional.com.br/wordpress/givewp/criptomoedas/"
-msgstr "https://www.linknacional.com.br/wordpress/givewp/criptomoedas/"
+msgid "https://www.linknacional.com/wordpress/givewp/criptomoedas/"
+msgstr "https://www.linknacional.com/wordpress/givewp/criptomoedas/"
 
 #. Description of the plugin
 #: lkngc-cryptocurrency-for-givewp.php:18
@@ -39,8 +39,8 @@ msgstr "Link Nacional"
 
 #. Author URI of the plugin
 #: lkngc-cryptocurrency-for-givewp.php:21
-msgid "https://www.linknacional.com.br/"
-msgstr "https://www.linknacional.com.br/"
+msgid "https://www.linknacional.com/"
+msgstr "https://www.linknacional.com/"
 
 #: Admin/LkngcCryptocurrencyForGivewpAdmin.php:87
 msgid "Bitcoin Wallet"

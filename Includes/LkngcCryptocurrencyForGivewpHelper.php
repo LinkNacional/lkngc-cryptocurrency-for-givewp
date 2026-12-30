@@ -9,7 +9,7 @@ if ( ! defined('ABSPATH')) {
 }
 
 /**
- * @see        https://www.linknacional.com.br/
+ * @see        https://www.linknacional.com/
  * @author     Link Nacional
  */
 final class LkngcCryptocurrencyForGivewpHelper {
